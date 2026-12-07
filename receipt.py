@@ -135,6 +135,34 @@ ARTIST_SPLITS = {
         "artist": "D-BLOK",
         "artist_share": 0.75,
         "house_name": "Johnathan",
+        # Handle of record: "D-BLOK" — supplied by the founder
+        # 2026-11-25 (05:34 EST), from D-BLOK himself. CORRECTED
+        # by the founder the same morning (05:36 EST): this is
+        # NOT a Cash App cashtag — whether D-BLOK has a Cash App
+        # is unknown, and no rail is to be assumed. Until the
+        # founder supplies the Cashtag, the artist's 75% is HELD
+        # by the house as a payable owed to D-BLOK.
+        "payout_handle": "D-BLOK",
+        "payout_rail": "HOLD - cashtag unknown, founder to supply",
+    },
+    # Added VII day of December, 2026 e.v.: two more D-BLOK
+    # singles — ANT TO THE GOAT and FROM THE DIRT — took the
+    # shelf on the first single's standing terms: same artist,
+    # same 75/25 division, same HOLD on the artist's share
+    # until the founder supplies the Cashtag.
+    "ANT TO THE GOAT": {
+        "artist": "D-BLOK",
+        "artist_share": 0.75,
+        "house_name": "Johnathan",
+        "payout_handle": "D-BLOK",
+        "payout_rail": "HOLD - cashtag unknown, founder to supply",
+    },
+    "FROM THE DIRT": {
+        "artist": "D-BLOK",
+        "artist_share": 0.75,
+        "house_name": "Johnathan",
+        "payout_handle": "D-BLOK",
+        "payout_rail": "HOLD - cashtag unknown, founder to supply",
     },
 }
 
