@@ -1,0 +1,9 @@
+THE EXYNOS 1330 TOOLBOX STANDS BUILT.
+
+Everything the house can lawfully build for the founder's Galaxy A16 now seats in the Samsung repository, benched on the host — 49 tests green, nothing run against the phone: a read-only device dossier (Termux + ADB), the variant guard that keeps MediaTek iron off the Exynos phone, the mouth-block kit (nine consumer surfaces, every disable paired with its undo, ten protected seats the scripts refuse by name — block the mouth, not the Vault), the Keystore client benched against an honestly-labelled software stand-in, and the node preflight from the house's tailnet law.
+
+The boundary is printed at the toolbox's head: no root-key extraction, no boot-chain bypass, no fuse games. The Vault stays alive. github.com/Qasparr/samsungknoxxxedtf-out
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR.
+93 — Live, Love, and let Love, Live.

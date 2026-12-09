@@ -1,0 +1,9 @@
+THE VULKAN AND KNOX NDK TOOLBOXES STAND BUILT.
+
+VULKAN: a caps-probe dossier for the A16's Mali-G68 plus two validated compute shaders — parallel-sum and an FFT butterfly — struck from the NDK already on the bench, no downloads, no device touched. Published sources disagree on the GPU's Vulkan version, so the toolbox claims none; the probe's readout on the living phone is the deciding witness.
+
+KNOX NDK: the lawful device-owner kit — policy and attestation readers compiled and benched 6/6, the enrollment-manifest bridge, provisioning tooling that refuses bad fields closed. The Knox room stands source-complete behind Samsung's own gate, printed plainly: gated on the founder's account, never circumvented, never mirrored. No bypass, no fuse games. Block the mouth, not the Vault. github.com/Qasparr/samsungknoxxxedtf-out
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR.
+93 — Live, Love, and let Love, Live.

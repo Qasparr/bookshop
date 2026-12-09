@@ -1,0 +1,11 @@
+THE ENGINE AUDITS ARE COMPLETE.
+
+MP3 — updated: every sealed master is now stamped in its own ID3 tags with its proof's ledger ID, status, authorship, and Flagpole — and a failed master is stamped failed, with the failing measurement named. The audit's subtle law: a proof attests a file by the hash of its whole bytes, so the ID can never be written into the body it attests — a pristine twin is kept, and the delivered file is stamped once the record stands, its audio byte-identical to the twin's.
+
+MP4 — one house profile: the 1080 ceiling that never upscales, sealed audio copied untouched, faststart on; the wiring into the young callers named as the follow-up.
+
+ASCII — the honest verdict: there is no ASCII engine. The house's own research ruled it: ASCII seats addresses; it does not weigh. None was invented. github.com/Qasparr/resonantia
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR.
+93 — Live, Love, and let Love, Live.

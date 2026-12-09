@@ -1,0 +1,15 @@
+THE EXYNOS 1330 TOOLBOX STANDS BUILT — EVERYTHING THE HOUSE CAN LAWFULLY BUILD FOR THE A16.
+
+For the founder's Galaxy A16 — Exynos 1330, board s5e8535 — a full toolbox now seats in the house's Samsung repository, built and benched on the host, forty-nine tests green, and nothing in it run against the phone. What is in the box:
+
+· INVENTORY — a device dossier in two forms, Termux and ADB: identity, sensors, thermals, governors, read-only, with unavailable readings recorded as unavailable, never invented.
+· VARIANT GUARD — the protective ruler: Exynos against MediaTek across the A16 family, ruled from model, codename, board, and SoC, with exact-token matching so a16xm never reads as a16x. The standing warning rides with it: the wrong variant's iron kills phones.
+· MOUTH-BLOCK — the vendor-layer isolation as a kit for the founder's own hand: nine consumer surfaces disabled by default, every line paired with its undo, and ten protected seats — KeyMint, the keystore, Gatekeeper, Weaver, the TEE — named in the manifest so the scripts refuse them by name. A self-guard aborts the whole run if the manifest ever names a protected package. Block the mouth, not the Vault.
+· KEYSTORE CLIENT — the post-quantum enclave's lawful half: attested key minting, sign and verify, attestation read from the chain, benched end-to-end against a software stand-in that names itself a stand-in in every record it issues. Deployment to the phone waits on the founder's word.
+· NODE PREFLIGHT — the phone-served node checks, from the house's hard-learned tailnet law.
+
+The boundary is printed at the top of the toolbox itself: no root-key extraction, no boot-chain bypass, no fuse-tripping instructions. The Vault stays alive. The record: github.com/Qasparr/samsungknoxxxedtf-out
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.
+93 — Live, Love, and let Love, Live.

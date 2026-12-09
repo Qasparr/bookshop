@@ -1,0 +1,13 @@
+THE HOUSE CAN SEE ITS MUSIC — THE IN-HOUSE MEDIA VISUALIZER STANDS BUILT.
+
+Asked tonight whether a visualizer for media could be made from our own tools and kit, the answer is built, demonstrated, and pushed: Resonantia's studio now carries a visualizer that renders any audio file as a video — and its face is the Double-Letter Dial.
+
+The twenty-six pairs stand seated on the Dial's sworn band, each pair lighting in gold in proportion to the energy the music itself puts near its tone — measured by the same FFT weighing the house masters by, smoothed like real lamps, the waveform running beneath, the letters drawn in the Lex Stellarrvm ABC Notation face. The source audio rides the video untouched, copied stream for stream. No rented service, no new dependency — ffmpeg, numpy, and PIL, all already on the bench.
+
+The demonstration is struck on the sealed Detroit Mugetsu master: 402 frames, the lights verified moving — because a visualizer whose frames do not move is a picture, not an instrument. The honest numbers ride with it: on this box the render runs about three times slower than real time, and the render stands unstamped in the proof ledger — no kind in the ledger covers a picture of a master without forcing one, and this house does not force. That seat waits on the founder's word.
+
+The record: github.com/Qasparr/resonantia — resonance/studio/visualize.py, twenty-one tests green.
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.
+93 — Live, Love, and let Love, Live.

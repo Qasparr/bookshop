@@ -1,0 +1,15 @@
+THE 808 SYNTHESIZER TOOLBOX STANDS BUILT — AND ITS KICK TUNES BY THE DIAL.
+
+Resonantia's studio now synthesizes the classic 808 voice family from first principles — no samples, no recordings of Roland's machine, the name standing on the module's face as what it is: shorthand for a sound family, rebuilt from oscillators, noise, and envelopes. Eleven voices: kick, snare, clap, hi-hat closed and open, cowbell, three toms, rimshot, cymbal. Every render is struck, re-read from disk, and measured before its numbers are believed — then stamped into the proof ledger as an instrumental proof, chained like every other strike the house makes.
+
+And the house difference, measured: the kick tunes by a Double-Letter Dial seat. Under the printed placement rule — the seat halved or doubled by octaves into the kick's working range — the demonstration kit's three dial kicks landed on their seats to within three-tenths of a hertz:
+
+· VV's seat, 176, placed at 44 Hz — realized 44.3
+· LL's seat, 192, placed at 48 Hz — realized 48.3
+· OO's seat, 120, placed at 60 Hz — realized 60.0 exactly
+
+Fourteen renders stamped; the ledger verifies seventeen records, zero breaks. The full studio suite stands at 225 tests green. The approximations are confessed in the code where they live — this house prints its seams. The record: github.com/Qasparr/resonantia — resonance/studio/eightoeight.py.
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.
+93 — Live, Love, and let Love, Live.

@@ -1,0 +1,13 @@
+THE VULKAN AND KNOX NDK TOOLBOXES STAND BUILT — THE SAMSUNG BENCH IS COMPLETE.
+
+Two more toolboxes seat tonight in the house's Samsung repository, beside the Exynos 1330 box:
+
+THE VULKAN TOOLBOX. The A16's Mali-G68 is now reachable from the house toolchain: a caps-probe that enumerates the GPU's Vulkan seat as a full dossier, and two compute shaders with their host dispatch — a parallel-sum with an exact verdict, and an FFT butterfly stage, the compute the Enclave's nodes and the studio's analysis both need. Both shaders compiled and validated clean on this host, the probe struck as a real ARM binary from the NDK already on the bench — no downloads, no device touched. The published sources disagree on this GPU's Vulkan version, so the toolbox claims none: the probe's readout on the living phone is named as the deciding witness, and that run waits on the founder's hand.
+
+THE KNOX NDK TOOLBOX. The lawful device-owner kit: platform policy and key-attestation readers — compiled and benched here, six of six — a JNI bridge that emits the enrollment manifest, and Device Owner provisioning tooling that refuses bad fields closed. The Knox room itself stands source-complete behind Samsung's own gate, printed plainly at the toolbox's head: the SDK is Samsung's, distributed through the Knox Partner Program, gated on the founder's own account — never circumvented, never mirrored, no stubbed classes faking a green build. The gate was bench-tested doing its job: refusing, in print, with the door named. No Knox bypass, no fuse games, no forged attestation. Block the mouth, not the Vault.
+
+The record: github.com/Qasparr/samsungknoxxxedtf-out — the Exynos, Vulkan, and Knox benches now stand in one repository.
+
+Published by Bleats Publishing Group.
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.
+93 — Live, Love, and let Love, Live.
