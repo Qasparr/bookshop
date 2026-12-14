@@ -7,7 +7,7 @@
 # Scientific Illuminism: Method of Science, Aim of Religion.
 #
 # MECHANISM: re-binds the bookstore edition's work (built 2026-12-14,
-# 5,157 pp single volume with plates, standing as one-object form) into
+# 5,162 pp single volume with plates, standing as one-object form) into
 # three volumes mapping the work's own architecture — I. The
 # Dictionary (interior as issued 2026-10-25, unchanged), II. The
 # Companion (maximized Scale of Inquiry body), III. The Apparatus
@@ -96,7 +96,7 @@ INVOKE = ("All Rights Reserved without Prejudice.\n"
 BRICK31 = ("Brick 31, ruled: the finale's form parted in the Yellow Bricks reaudit "
            "(single PDF versus bound set). The founder ruled 2026-12-14 10:14 EST — "
            "\"That's the play then\" — accepting the bound set. This set is that ruling "
-           "executed. The single-volume bookstore edition (5,157 pp, 2026-12-14) stands "
+           "executed. The single-volume bookstore edition (5,162 pp, 2026-12-14) stands "
            "beside it as the one-object form, neither removed nor repriced; the parting "
            "is marked, never vanished.")
 
@@ -129,13 +129,14 @@ SET_CONTENTS = (
     "issued works keep their forms. Volume II, THE COMPANION (1,399 pp): cover and "
     "binding plates before the maximized Scale of Inquiry (4,423 full "
     "Who/What/Where/When/Why/How; 80 held with proof and lift conditions). "
-    "Volume III, THE APPARATUS (30 pp): cover, binding, and set plates; the full Wells "
+    "Volume III, THE APPARATUS (35 pp): cover, binding, and set plates; the full Wells "
     "report, TABVLA, VESTIGATOR, Visual Plates, four-seat 2nd/5th differential, "
     "pronunciation plates (III.VIII), and denunciation plates (III.IX). Cross-references "
     "resolve by volume and section (e.g. III.V is the Vestigator; II carries the Scale "
     "entire). An update revises one volume and leaves two standing: the denunciation "
     "table has landed entire (13,145 rows) and its plates seat in III.IX; the Pig Latin "
-    "decoder verdict remains pending its strike and, when it lands, revises Volume III only.")
+    "verdict has landed — FAILS as audit decoder, earned seat DENUNCIATION CALIBRATION "
+    "(founder-named 2026-12-14) — and revised Volume III only.")
 
 def front_matter(vol_roman, vol_name, vol_desc):
     pdf = new_doc(); page, h, sec, p, small = make_helpers(pdf)
@@ -218,8 +219,9 @@ def apparatus_body():
       "set — and nothing that must stand unchanged. It is the volume that revises: "
       "when a well deepens, a verdict lands, or a differential seat moves, Volume III "
       "re-issues and Volumes I–II stand. The Pig Latin decoder seat is the standing "
-      "example: the denunciation table has landed entire and its plates seat in IX; "
-      "the verdict remains pending its strike and, when it lands, revises this volume only.")
+      "example: the denunciation table landed entire, its plates seat in IX, and the verdict "
+      "— FAILS as audit decoder, earned seat DENUNCIATION CALIBRATION, founder-named "
+      "2026-12-14 — revised this volume only.")
     sec("II. THE FULL WELLS")
     p("Four wells, each a complete pass over all 13,145 entries (Volume I). Every "
       "annotation carries citation, note, and reasoning inline — a value without its "
@@ -276,8 +278,8 @@ def apparatus_body():
         ("KJV diff", "1,424 exact; 176 partial; 8 corrected; 10 flagged; 1 wrong-ref; 2 out of court", "ATTESTED"),
         ("Brick-21 verification", "12,790 / 13,145 bodies = 97.30%", "ATTESTED"),
         ("Brick 31 finale form", "RULED 2026-12-14 — bound set (founder: \"That's the play then\")", "ATTESTED"),
-        ("Pig Latin decoder seat", "Denunciation table landed entire (13,145 rows; plates III.IX); verdict PENDING its strike, revises this volume only", "CONSTRUCTED / UNCHARTED"),
-        ("Pronunciation seat", "0 respellings in 13,145 entries; census and marks plates III.VIII", "ATTESTED / CONSTRUCTED probe"),
+        ("Denunciation Calibration", "Pig Latin FAILS as audit decoder (ABC 0/48, falsifier fired); earned seat named DENUNCIATION CALIBRATION by founder 2026-12-14 — calibration standard for the Denunciation Reference System (13,145 rows; plates III.IX), not an audit evidence arm", "VERDICT SEATED 2026-12-14"),
+        ("Pronunciation seat", "2nd: 0 respellings in 13,145 entries (III.VIII Plates I-II); 5th front-matter table seated beside it by founder order 2026-12-14 (Plates III-VII, labeled 5th)", "ATTESTED census / 5E data"),
     ]
     for a, b, t in rows:
         p(f"- {a}: {b} [{t}]")
@@ -405,8 +407,8 @@ vols = [
      "matter; then the apparatus entire — full Wells report, Scale coordinate, "
      "TABVLA, VESTIGATOR, Visual Plates, four-seat differential, pronunciation "
      "plates (VIII), and denunciation plates (IX) — recomputed live at this "
-     "binding. This is the volume that revises; the Pig Latin verdict remains "
-     "pending, while its denunciation table stands seated entire.",
+     "binding. This is the volume that revises; the Pig Latin verdict stands: FAILS as audit decoder, "
+     "earned seat DENUNCIATION CALIBRATION (founder-named 2026-12-14), table seated entire.",
      None,  # body built below
      "BLACKS-LAW-MAGVS-VOL-III-APPARATUS.pdf"),
 ]

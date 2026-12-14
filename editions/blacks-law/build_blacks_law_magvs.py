@@ -131,7 +131,7 @@ p(INVOKE)
 p("EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause\n"
   "SPDX: LicenseRef-EE-ARR-FR-1.2")
 small("Brick 31 coordinate, printed plainly: the founder ruled the finale a bound set "
-      "2026-12-14 (\"That's the play then\"). This 5,157-page bookstore PDF stands beside "
+      "2026-12-14 (\"That's the play then\"). This 5,162-page bookstore PDF stands beside "
       "that set as the one-object form. Cover and binding plates seat before this title "
       "apparatus; pronunciation and denunciation table plates seat at Sections VIII–IX. "
       "The 2026-10-25 interior and the Companion body are bound unchanged inside — "
@@ -210,8 +210,8 @@ rows = [
  ("Scan-limitation markers", "775 markers over 772 entries (132 strong, 643 candidate)", "DERIVED"),
  ("KJV diff", "1,424 exact; 176 partial; 8 corrected; 10 flagged; 1 wrong-ref; 2 out of court", "ATTESTED"),
  ("Brick-21 verification", "12,790 / 13,145 bodies = 97.30%", "ATTESTED"),
- ("Pig Latin decoder seat", "denunciation table landed entire (13,145 rows; plates Section IX); verdict pending its strike", "CONSTRUCTED / UNCHARTED"),
- ("Pronunciation seat", "0 respellings in 13,145 entries; census and marks plates Section VIII", "ATTESTED / CONSTRUCTED probe"),
+ ("Denunciation Calibration", "Pig Latin FAILS as audit decoder (ABC 0/48, falsifier fired); earned seat named DENUNCIATION CALIBRATION by founder 2026-12-14 — calibration standard for the Denunciation Reference System (13,145 rows; plates Section IX), not an audit evidence arm", "VERDICT SEATED 2026-12-14"),
+ ("Pronunciation seat", "2nd: 0 respellings in 13,145 entries (Section VIII Plates I-II); 5th front-matter table seated beside it by founder order 2026-12-14 (Plates III-VII, labeled 5th)", "ATTESTED census / 5E data"),
 ]
 for a, b, t in rows:
     p(f"- {a}: {b} [{t}]")

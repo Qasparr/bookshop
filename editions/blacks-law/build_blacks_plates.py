@@ -16,9 +16,10 @@
 # plates seat before front matter; table plates seat in apparatus.
 # DOCTRINE: a plate without reasoning is not shippable. Every plate
 # therefore carries its seat reasoning on its face. The 1910
-# pronunciation seat is printed empty because the census proves it
-# empty; no later-edition pronunciation table is imported and
-# dressed as Black's 2nd. Denunciation is the founder's coinage and
+# pronunciation seat of the 2nd prints empty because the census
+# proves it empty; the 5th edition's front-matter table seats
+# beside that proof, labeled as the 5th's, by founder's order
+# 2026-12-14 — never dressed as Black's 2nd. Denunciation is the founder's coinage and
 # keeps his name. Every gate prints reasoning + proof + lift.
 # All Rights Reserved without Prejudice.
 # Under the Authority of the Living Man, standing in his Reservation.
@@ -83,14 +84,14 @@ VOLUMES = {
     "III": {
         "name": "THE APPARATUS",
         "function": "Wells · TABVLA · VESTIGATOR · Plates · Differential · Denunciation",
-        "pages": "30 pp",
+        "pages": "35 pp",
         "accent": BURGUNDY,
         "reason": "Volume III is the revising volume: proof, tables, and plates live here so Volumes I–II can stand when apparatus grows.",
     },
     "SINGLE": {
         "name": "THE ONE-OBJECT FORM",
         "function": "Dictionary, Companion, and Apparatus bound in one volume",
-        "pages": "5,157 pp",
+        "pages": "5,162 pp",
         "accent": GOLD,
         "reason": "The single volume stands beside the bound set for the reader who wants one object; it carries the same table plates in its apparatus.",
     },
@@ -294,7 +295,7 @@ def set_plate():
     boards = [
         ("I", "THE\nDICTIONARY", "3,742 pp", GOLD, 92),
         ("II", "THE\nCOMPANION", "1,399 pp", TEAL, 226),
-        ("III", "THE\nAPPARATUS", "30 pp", BURGUNDY, 360),
+        ("III", "THE\nAPPARATUS", "35 pp", BURGUNDY, 360),
     ]
     top = y + 22
     for roman, name, pages, accent, x in boards:
@@ -313,7 +314,7 @@ def set_plate():
         pdf, 74, yy + 10, 464,
         "Reasoning: Brick 31 parted on form and the founder ruled the bound set. "
         "Volume I preserves the issued dictionary, Volume II carries the maximized "
-        "inquiry, and Volume III carries proof and plates. The 5,157-page single "
+        "inquiry, and Volume III carries proof and plates. The 5,162-page single "
         "volume stands beside the set as the one-object form; it is not a fourth "
         "member of the set.",
         10.5, "", INK, "serif", 15,
@@ -369,7 +370,7 @@ def pronunciation_plate_1(stats):
         "and dressed as Black's 2nd.",
         9.5, "", INK, "serif", 13,
     )
-    _caption(pdf, "Seat: Volume III, §VIII; cross-reference plate in Volume I front matter. Tier: ATTESTED census; the empty seat is the finding.")
+    _caption(pdf, "Seat: Volume III, §VIII; cross-reference in Volume I. Tier: ATTESTED census. The gate lift stands executed at Plates III–VII: the 5th edition seated as its own named source.")
     return _save(pdf, "PLATE-PRONUNCIATION-I-EMPTY-SEAT")
 
 
@@ -434,20 +435,188 @@ def pronunciation_crossref_plate():
         pdf, 84, yy, 444,
         "Reasoning: the reader meets the terms in Volume I, so the empty seat is "
         "marked here where the question arises. The census, the constructed marks "
-        "probe, and the gate with its lift condition stand in Volume III, §VIII, "
+        "probe, and the 5th-edition front-matter pronunciation table (Plates III–VII, "
+        "seated by founder's order 2026-12-14 and labeled as the 5th's) stand in Volume III, §VIII, "
         "because apparatus revises there and the issued dictionary interior does not.",
         11, "", INK, "serif", 16,
     )
     yy = _center(pdf, yy + 18, "SEE VOLUME III · §VIII · TABVLA PRONVNTIATIONIS", 11, "B", BURGUNDY, "sans", 14)
-    _caption(pdf, "This plate is a cross-reference, not a pronunciation table. Nothing has been imported from a later edition.")
+    _caption(pdf, "Cross-reference only. The 5th-edition front-matter table seats in Volume III, §VIII, Plates III–VII, labeled as the 5th's by founder's order 2026-12-14.")
     return _save(pdf, "PLATE-PRONUNCIATION-CROSSREF-VOL-I")
+
+
+# --- 5th-edition front-matter pronunciation data, seated 2026-12-14 ---
+# MECHANISM: the data below was read from the house scan of Black's
+# Law Dictionary, Fifth Edition (West, 1979), front matter
+# pp. VII-XIV (house copy: user/files scan, 1,525 pp; contents p. v
+# seats Pronunciation of Latin VII, Outline IX, Transcription XI,
+# Guide XII). It is re-typeset as house plates, not facsimiled;
+# values are seated complete, examples one per value.
+# DOCTRINE: the 2nd edition's empty seat (Plate I) stands unblurred
+# beside these plates. Founder's fair-use rulings 2026-12-14 and the
+# Pig Latin strike's gate reasoning both stand of record; this
+# seating executes his explicit order of 2026-12-14 10:43 EST and
+# expands no further than the pronunciation table.
+
+SRC5 = ("Source: Black's Law Dictionary, Fifth Edition (West Publishing Co., 1979), "
+        "front matter, seated by founder's order 2026-12-14. Data re-typeset; "
+        "not the 2nd edition's table — the 2nd prints none (Plate I).")
+
+def _data_table(pdf, y, widths, headers, rows, row_h=17, size=8.4):
+    x0 = 54
+    _rect(pdf, x0, y, sum(widths), 20, fill=PURPLE)
+    x = x0
+    for w, head in zip(widths, headers):
+        _left(pdf, x + 5, y + 4, w - 10, head, 7.8, "B", CREAM, "sans", 10)
+        x += w
+    y += 20
+    for i, row in enumerate(rows):
+        import math
+        lines = 1
+        for w, c in zip(widths, row):
+            chars = max(6, int((w - 10) / (size * 0.52)))
+            lines = max(lines, math.ceil(len(str(c)) / chars) + str(c).count("\n"))
+        h = row_h * lines
+        fill = WHITE if i % 2 == 0 else (239, 230, 211)
+        _rect(pdf, x0, y, sum(widths), h, fill=fill, draw=(216, 202, 174), width=0.4)
+        x = x0
+        for j, (w, val) in enumerate(zip(widths, row)):
+            _left(pdf, x + 5, y + 3, w - 10, str(val), size,
+                  "B" if j == 0 else "", INK, "serif", size + 2.6)
+            x += w
+        y += h
+    return y
+
+def pronunciation_plate_3():
+    pdf = _pdf()
+    y = _plate_header(pdf, "TABVLA PRONVNTIATIONIS · PLATE III · 5TH EDITION",
+        "OUTLINE OF LATIN PRONUNCIATIONS (a–u)",
+        "5th-edition front matter, p. IX — three systems, letter by letter")
+    rows = [
+        ("a","/a/","/a/","/a, æ, ə, o/"), ("b","/b/","/b/","/b/"),
+        ("c","/k/","/ch/ before i, e; /k/ elsewhere","/s, sh, z, k/"),
+        ("d","/d/","/d/","/d/"),
+        ("e","/ey, e/","/ey, e/","/e, ey, ə, i, iy/"),
+        ("f","/f/","/f/","/f/"),
+        ("g","/ŋ/ before n; /g/ elsewhere","/j/ before i, e; /g/ elsewhere; gn = /ny/","/j, g/"),
+        ("h","/h/","/h/ or silent; /k/ in nihil, mihi","/h/ or silent"),
+        ("i","/i, iy/","/i, iy/","/i, iy, ay, ə/"),
+        ("j","/y/","/y/","/j/"), ("k","/k/","/k/","/k/"),
+        ("l","/l/","/l/","/l/"), ("m","/m/","/m/","/m/"),
+        ("n","/n, ŋ/","/n, ŋ/","/n, ŋ/"),
+        ("o","/o, ow/","/o, ow/","/o, a, ə, ow/"),
+        ("p","/p/","/p/","/p/"), ("qu","/kw/","/kw/","/kw/"),
+        ("r","/r/","/r/","/r/"),
+        ("s","/s/","/z/ between vowels; /s/ elsewhere","/s, z, sh, zh/"),
+        ("t(h)","/t/","/ts/ before i+vowel (not after s,t,x); /t/ else","/t, d, sh, ch/; th as /θ/"),
+        ("u","/u, uw, w/","/w/ after q or ng; /uw/ elsewhere","/yuw, uw, u, yə, ə, i, w/"),
+    ]
+    yy = _data_table(pdf, y, [44, 150, 180, 130],
+        ["LTR","REFORMED PHILOLOGICAL","ITALIANATE","ANGLO-LATIN"], rows, row_h=16.5)
+    yy = _left(pdf, 54, yy + 10, 504,
+        "Merged cells in the source (one value spanning systems) are seated in each "
+        "system's column so the plate reads without the source's rule-work. " + SRC5,
+        8.6, "", MUTED, "serif", 11.5)
+    _caption(pdf, "Seat: Volume III, §VIII (single-volume §VIII). Reasoning: the reader of Latin terms needs the three coexisting systems side by side; Anglo-Latin is the law's own.")
+    return _save(pdf, "PLATE-PRONUNCIATION-III-OUTLINE-A-U")
+
+def pronunciation_plate_4():
+    pdf = _pdf()
+    y = _plate_header(pdf, "TABVLA PRONVNTIATIONIS · PLATE IV · 5TH EDITION",
+        "OUTLINE (v–z) · THE THREE SYSTEMS · TRANSCRIPTION",
+        "5th-edition front matter, pp. VII–VIII, X–XI")
+    rows = [
+        ("v","/w/","/v/","/v/"),
+        ("x","/ks/; x + /ch/ = /ksh/","/ks/; x + /ch/ = /ksh/","/ks, gz, z, s/"),
+        ("y","/i, iy/","/iy/ or German ü","/ay, iy, i, y/"),
+        ("z","/z/","/z, dz/","/z/"),
+    ]
+    yy = _data_table(pdf, y, [44, 150, 180, 130],
+        ["LTR","REFORMED PHILOLOGICAL","ITALIANATE","ANGLO-LATIN"], rows, row_h=17)
+    yy += 12
+    yy = _left(pdf, 54, yy, 504, "THE THREE SYSTEMS (pp. VII–VIII, seated in brief)", 9, "B", BURGUNDY, "sans", 11)
+    yy = _left(pdf, 54, yy + 4, 504,
+        "The 5th's pronunciations are descriptive, from actual usage, not prescriptive; "
+        "where alternates exist the philologically more appropriate generally stands first. "
+        "Reformed (philological/Roman): reconstructed classical sound, the scholars' and "
+        "Latin teachers' system. Anglo-Latin (English): the system of law, medicine, and "
+        "general usage, carrying English sound-change — alumni /əlámnay/ against alumnae "
+        "/əlámniy/, sine die /sáyniy dáyiy/. Italianate: from Later Latin, standard in Roman "
+        "Catholicism and canon law, music, art history, medieval studies. Attested Anglo-Latin "
+        "forms may part from systematic expectation — bona fide /bównə fáydiy/, minor "
+        "/máynər/ — usage resolving against correctness, then creating new conflicts (p. X).",
+        9.3, "", INK, "serif", 12.5)
+    yy += 8
+    yy = _left(pdf, 54, yy, 504, "TRANSCRIPTION (p. XI, seated in brief)", 9, "B", BURGUNDY, "sans", 11)
+    yy = _left(pdf, 54, yy + 4, 504,
+        "Derived from a traditional phonemic analysis of American English (Trager–Smith); "
+        "symbol values vary with context, so one transcription serves a range of dialects. "
+        "Sounds foreign to English take customary English substitutes (German Bach's fricative "
+        "as /k/, French eu as /yuw/). Rubrics apply in order: the earlier, more specific "
+        "context takes preference over the later 'elsewhere' variant. Special symbols: "
+        "æ (ash), ð (edh), ə (schwa), ŋ (angma), θ (theta). Symbols are arbitrary signs, "
+        "not English letter-values. " + SRC5,
+        9.3, "", INK, "serif", 12.5)
+    _caption(pdf, "Seat: Volume III, §VIII (single-volume §VIII). The essay is seated in brief, in the house's words; the table data entire.")
+    return _save(pdf, "PLATE-PRONUNCIATION-IV-OUTLINE-V-Z")
+
+def _guide_plate(num, title, rows, slug):
+    pdf = _pdf()
+    y = _plate_header(pdf, f"TABVLA PRONVNTIATIONIS · PLATE {num} · 5TH EDITION",
+        title, "5th-edition front matter, Guide to Pronunciation Symbols — values complete, one example per value")
+    yy = _data_table(pdf, y, [52, 452], ["SYM","VALUES AND EXAMPLES"], rows, row_h=16.5, size=8.8)
+    yy = _left(pdf, 54, yy + 10, 504, SRC5, 8.6, "", MUTED, "serif", 11.5)
+    _caption(pdf, "Seat: Volume III, §VIII (single-volume §VIII). Reasoning: these symbols are the key to every respelling the 5th prints; without the key the table cannot be read.")
+    return _save(pdf, slug)
+
+def pronunciation_plate_5():
+    return _guide_plate("V", "GUIDE TO PRONUNCIATION SYMBOLS (a–f)", [
+        ("a","/ay/ aye, eye, lie · /aw/ out, how · /ar/ bark, car · /a/ elsewhere, father (in many dialects = /o/)"),
+        ("æ","/æ/ cat"),
+        ("b","/b/ bill"),
+        ("ch","/ch/ chill, church, nature, question"),
+        ("d","/d/ dill, odor (better/bedder may both be /bédər/)"),
+        ("ð","/ð/ this, smooth, thou — not /θ/"),
+        ("e","/ey/ they, make · /ehr/ error, merry · /er/ there, air · /e/ elsewhere, dell, bet"),
+        ("ə","/əhr/ current · /ər/ murder, world · /ə́/ stressed, but, blood · /ə/ unstressed, sofa"),
+        ("f","/f/ fill, rough"),
+    ], "PLATE-PRONUNCIATION-V-GUIDE-A-F")
+
+def pronunciation_plate_6():
+    return _guide_plate("VI", "GUIDE TO PRONUNCIATION SYMBOLS (g–r)", [
+        ("g","/g/ always hard: gall, Gaul, lag"),
+        ("h","silent diacritic in /ehr, əhr, ihr, ohr/ and /ch, sh, zh/; otherwise /h/ hill"),
+        ("i","/iy/ machine, each · /ihr/ irrigate · /ir/ pier, hear · /i/ elsewhere, sit, pretty"),
+        ("j","/j/ Jill, general, edge, soldier"),
+        ("k","/k/ kill, cool"),
+        ("l","/l/ Lill"),
+        ("m","/m/ mill"),
+        ("n","/n/ nil · /ŋ/ thing, singer, finger"),
+        ("o","/oy/ boy · /ow/ know, sew · /ohr/ foreign · /or/ bore, course · /o/ elsewhere, rot, law"),
+        ("p","/p/ pill, lip"),
+        ("r","/r/ rill; coloring in /ar, e(h)r, ə(h)r, i(h)r, o(h)r, ur/"),
+    ], "PLATE-PRONUNCIATION-VI-GUIDE-G-R")
+
+def pronunciation_plate_7():
+    return _guide_plate("VII", "GUIDE TO PRONUNCIATION SYMBOLS (s–z, stress)", [
+        ("s","/sh/ shill, sugar, issue · /s/ sill, city"),
+        ("t","/t/ till, hit"),
+        ("θ","/θ/ thin, thought — ether /íyθər/ against either /íyðər/"),
+        ("u","/uw/ too, through, crude · /ur/ jury, poor · /u/ elsewhere, put, good, could"),
+        ("w","/w/ will, weather; diphthongs /aw, ow, uw/"),
+        ("y","/y/ yes, union; diphthongs /ay, ey, iy, oy/"),
+        ("z","/zh/ Zhivago, pleasure, garage · /z/ zoo, rose, Xenophon"),
+        ("´  `","primary (strong) stress ´ · secondary (weaker) ` — telegraphic /tèlægrǽfək/, telegram /télægræm/"),
+        ("( )","optional elements: new /n(y)úw/ = /nyúw/ or /núw/; ratio /réysh(iy)ow/"),
+        ("°","'and the rest that precedes/follows': alumni /əlámnay/°niy/ = /əlámnay/ or /əlámniy/"),
+    ], "PLATE-PRONUNCIATION-VII-GUIDE-S-Z")
 
 
 def denunciation_plate_1(stats):
     pdf = _pdf()
     y = _plate_header(
         pdf,
-        "TABVLA DENUNCIATIONIS · PLATE I",
+        "TABVLA DENUNCIATIONIS · DENUNCIATION CALIBRATION · PLATE I",
         "EVERY TERM DENUNCIATED",
         "13,145 headwords transformed entire — the table is the decoder",
     )
@@ -501,7 +670,7 @@ def denunciation_plate_1(stats):
         "decoder; the rule generates, the table decides.",
         9.5, "", INK, "serif", 13,
     )
-    _caption(pdf, "Seat: Volume III, §IX. Source: denunciation-stats.json and denunciation-table.csv, Pig Latin test strike.")
+    _caption(pdf, "Seat: Volume III, §IX (single-volume §IX) — DENUNCIATION CALIBRATION, named by the founder 2026-12-14 (marked revision): Pig Latin is the calibration standard the Denunciation Reference System is measured against, not an audit evidence arm. Source: Pig Latin test strike.")
     return _save(pdf, "PLATE-DENUNCIATION-I-CENSUS")
 
 
@@ -509,7 +678,7 @@ def denunciation_plate_2(stats):
     pdf = _pdf()
     y = _plate_header(
         pdf,
-        "TABVLA DENUNCIATIONIS · PLATE II",
+        "TABVLA DENUNCIATIONIS · DENUNCIATION CALIBRATION · PLATE II",
         "WORKED FORMS AND MASQUERADES",
         "Reasoning rides with every assignment",
     )
@@ -550,7 +719,7 @@ def denunciation_plate_2(stats):
     _center(pdf, yy + 9, "MASQUERADES — DENUNCIATED FORM IS ALREADY A HEADWORD", 9, "B", BURGUNDY, "sans", 11)
     _center(pdf, yy + 30, "AIR → AIRWAY · B → BAY · FR → FRAY · K → KAY · P → PAY · REST, 17 → ESTRAY, 17", 10, "B", PURPLE, "serif", 13)
     _center(pdf, yy + 50, "Cite the term beside the form wherever the ambiguity flag stands.", 9, "", MUTED, "serif", 11)
-    _caption(pdf, "Seat: Volume III, §IX. Constructed seats are labelled constructed; headword seats are taken from the table of record.")
+    _caption(pdf, "Seat: Volume III, §IX — Denunciation Calibration (founder-named 2026-12-14). Constructed seats are labelled constructed; headword seats are taken from the table of record.")
     return _save(pdf, "PLATE-DENUNCIATION-II-WORKED-FORMS")
 
 
@@ -558,7 +727,7 @@ def denunciation_plate_3(stats):
     pdf = _pdf()
     y = _plate_header(
         pdf,
-        "TABVLA DENUNCIATIONIS · PLATE III",
+        "TABVLA DENUNCIATIONIS · DENUNCIATION CALIBRATION · PLATE III",
         "LATIN UNDER ENGLISH RULES",
         "What the transform does to the tongue it was not built for",
     )
@@ -603,7 +772,7 @@ def denunciation_plate_3(stats):
         "against 1,083 more form-guessed; lift, a scan-verified language-tagged parse.",
         9.5, "", INK, "serif", 13,
     )
-    _caption(pdf, "Seat: Volume III, §IX. Greek seat: 7 marker-seated rows; Greek script in the OCR corpus: 0 characters.")
+    _caption(pdf, "Seat: Volume III, §IX — Denunciation Calibration (founder-named 2026-12-14). Greek seat: 7 marker-seated rows; Greek script in the OCR corpus: 0 characters.")
     return _save(pdf, "PLATE-DENUNCIATION-III-LATIN")
 
 
@@ -611,7 +780,7 @@ def denunciation_plate_4(stats):
     pdf = _pdf()
     y = _plate_header(
         pdf,
-        "TABVLA DENUNCIATIONIS · PLATE IV",
+        "TABVLA DENUNCIATIONIS · DENUNCIATION CALIBRATION · PLATE IV",
         "FAILURE SEATS AND THE REFERENCE PROCESS",
         "Every gate with reasoning, proof, and lift",
     )
@@ -640,7 +809,7 @@ def denunciation_plate_4(stats):
         "Seat term → read table form → check ambiguity flag →\npronunciation column NOT SEATED IN 2E → cite term beside form",
         9.5, "", CREAM, "serif", 13,
     )
-    _caption(pdf, "Seat: Volume III, §IX. Appendix Table of Abbreviations: 4,206 candidate rows denunciated entire, OCR-fragile and labelled candidate.")
+    _caption(pdf, "Seat: Volume III, §IX — Denunciation Calibration (founder-named 2026-12-14). Appendix Table of Abbreviations: 4,206 candidate rows denunciated entire, OCR-fragile and labelled candidate.")
     return _save(pdf, "PLATE-DENUNCIATION-IV-FAILURE-SEATS")
 
 
@@ -661,6 +830,11 @@ def ensure_plate_assets():
         "pronunciation": [
             pronunciation_plate_1(stats),
             pronunciation_plate_2(stats),
+            pronunciation_plate_3(),
+            pronunciation_plate_4(),
+            pronunciation_plate_5(),
+            pronunciation_plate_6(),
+            pronunciation_plate_7(),
         ],
         "denunciation": [
             denunciation_plate_1(stats),
