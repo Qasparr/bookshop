@@ -7,17 +7,20 @@
 # Scientific Illuminism: Method of Science, Aim of Religion.
 #
 # MECHANISM: re-binds the bookstore edition's work (built 2026-12-14,
-# 5,148 pp single volume, which stands as the one-object form) into
+# 5,157 pp single volume with plates, standing as one-object form) into
 # three volumes mapping the work's own architecture — I. The
 # Dictionary (interior as issued 2026-10-25, unchanged), II. The
 # Companion (maximized Scale of Inquiry body), III. The Apparatus
 # (full Wells, TABVLA, VESTIGATOR recomputed live, Visual Plates,
-# four-seat 2nd/5th differential). Each volume carries its own title
+# four-seat 2nd/5th differential). Cover and binding plates seat
+# before front matter; pronunciation and denunciation table plates
+# seat in Volume III, with a pronunciation cross-reference in I.
+# Each volume carries its own title
 # block, Flagpole front/back, colophon, and resolving footers under
 # the set's one claim; cross-volume references resolve by volume and
 # section. An update revises one volume and leaves two standing —
-# the Pig Latin verdict, when its strike lands, revises Volume III
-# only; that seat is printed pending, not waited for.
+# the denunciation table has landed entire; the Pig Latin verdict,
+# when its strike lands, revises Volume III only.
 # DOCTRINE: Brick 31 parted on the finale's form; the founder ruled
 # 2026-12-14 10:14 EST, "That's the play then," accepting the desk's
 # recommendation of the bound set. Nothing issued is rewritten;
@@ -31,6 +34,9 @@
 import json, os, re
 from fpdf import FPDF
 from pypdf import PdfReader, PdfWriter
+from build_blacks_plates import ensure_plate_assets
+
+PLATE_ASSETS = ensure_plate_assets()
 
 HOME = os.path.expanduser("~")
 FIN = f"{HOME}/workspace/your_files/blacks-teachers-editions/final"
@@ -90,7 +96,7 @@ INVOKE = ("All Rights Reserved without Prejudice.\n"
 BRICK31 = ("Brick 31, ruled: the finale's form parted in the Yellow Bricks reaudit "
            "(single PDF versus bound set). The founder ruled 2026-12-14 10:14 EST — "
            "\"That's the play then\" — accepting the bound set. This set is that ruling "
-           "executed. The single-volume bookstore edition (5,148 pp, 2026-12-14) stands "
+           "executed. The single-volume bookstore edition (5,157 pp, 2026-12-14) stands "
            "beside it as the one-object form, neither removed nor repriced; the parting "
            "is marked, never vanished.")
 
@@ -117,16 +123,19 @@ def make_helpers(pdf):
     return page, h, sec, p, small
 
 SET_CONTENTS = (
-    "THE SET — three volumes under one claim. Volume I, THE DICTIONARY: the "
+    "THE SET — three volumes under one claim. Volume I, THE DICTIONARY (3,742 pp): "
+    "cover, binding, and pronunciation cross-reference plates before the "
     "reaudit/upgraded 2nd-edition interior as issued 2026-10-25 (3,735 pp), unchanged — "
-    "issued works keep their forms. Volume II, THE COMPANION: the maximized Scale of "
-    "Inquiry (4,423 full Who/What/Where/When/Why/How; 80 held with proof and lift "
-    "conditions). Volume III, THE APPARATUS: the full Wells report, TABVLA, VESTIGATOR, "
-    "Visual Plates, and the four-seat 2nd/5th differential. Cross-references resolve by "
-    "volume and section (e.g. III.V is the Vestigator; II carries the Scale entire). "
-    "An update revises one volume and leaves two standing: the Pig Latin decoder "
-    "verdict, when its strike lands, revises Volume III only — that seat stands PENDING "
-    "in III.IV, printed, not waited for.")
+    "issued works keep their forms. Volume II, THE COMPANION (1,399 pp): cover and "
+    "binding plates before the maximized Scale of Inquiry (4,423 full "
+    "Who/What/Where/When/Why/How; 80 held with proof and lift conditions). "
+    "Volume III, THE APPARATUS (30 pp): cover, binding, and set plates; the full Wells "
+    "report, TABVLA, VESTIGATOR, Visual Plates, four-seat 2nd/5th differential, "
+    "pronunciation plates (III.VIII), and denunciation plates (III.IX). Cross-references "
+    "resolve by volume and section (e.g. III.V is the Vestigator; II carries the Scale "
+    "entire). An update revises one volume and leaves two standing: the denunciation "
+    "table has landed entire (13,145 rows) and its plates seat in III.IX; the Pig Latin "
+    "decoder verdict remains pending its strike and, when it lands, revises Volume III only.")
 
 def front_matter(vol_roman, vol_name, vol_desc):
     pdf = new_doc(); page, h, sec, p, small = make_helpers(pdf)
@@ -156,7 +165,8 @@ def front_matter(vol_roman, vol_name, vol_desc):
       "Black's Law Dictionary, 5th ed. (1979) — four-seat differential complete "
       "citations only (III.VII), fair use per founder's rulings 2026-12-14. King James "
       "Version — Scripture well court. UCC Article 1 — reservation seat (III.VII). "
-      "House instruments: TABVLA (III.IV), VESTIGATOR (III.V), Brick-21 scan-verification, "
+      "House instruments: TABVLA (III.IV), VESTIGATOR (III.V), pronunciation census "
+      "(III.VIII), denunciation table and system (III.IX), Brick-21 scan-verification, "
       "Brick-22 Scale rebuild (Volume II), census reconciliation, marker census. "
       "Standards: Teacher's Edition format; SP-ARR-001 v1.2; EE-ARR-FR 1.2. "
       "The interior's own table carries the fuller authorities as issued (Volume I).")
@@ -180,7 +190,9 @@ def colophon(vol_roman, vol_name):
     pdf = new_doc(); page, h, sec, p, small = make_helpers(pdf)
     page()
     sec("COLOPHON")
-    p(f"Volume {vol_roman}, {vol_name}, of the Black's finale bound set. Generated "
+    p(f"Volume {vol_roman}, {vol_name}, of the Black's finale bound set. Cover, "
+      "binding, and table plates generated by build_blacks_plates.py and seated by "
+      "volume. Generated "
       "2026-12-14 by the desk under Brick 31's ruling of that day (founder: \"That's "
       "the play then\"). Builder: build_blacks_bound_set.py beside this file in the "
       "bookshop. Interior and Companion bodies bound unchanged as issued; apparatus "
@@ -206,8 +218,8 @@ def apparatus_body():
       "set — and nothing that must stand unchanged. It is the volume that revises: "
       "when a well deepens, a verdict lands, or a differential seat moves, Volume III "
       "re-issues and Volumes I–II stand. The Pig Latin decoder seat is the standing "
-      "example: under test on this corpus by the founder's order 2026-12-14, verdict "
-      "pending its strike; when it lands it revises this volume only (see IV).")
+      "example: the denunciation table has landed entire and its plates seat in IX; "
+      "the verdict remains pending its strike and, when it lands, revises this volume only.")
     sec("II. THE FULL WELLS")
     p("Four wells, each a complete pass over all 13,145 entries (Volume I). Every "
       "annotation carries citation, note, and reasoning inline — a value without its "
@@ -264,7 +276,8 @@ def apparatus_body():
         ("KJV diff", "1,424 exact; 176 partial; 8 corrected; 10 flagged; 1 wrong-ref; 2 out of court", "ATTESTED"),
         ("Brick-21 verification", "12,790 / 13,145 bodies = 97.30%", "ATTESTED"),
         ("Brick 31 finale form", "RULED 2026-12-14 — bound set (founder: \"That's the play then\")", "ATTESTED"),
-        ("Pig Latin decoder seat", "PENDING — under test on this corpus by founder's order 2026-12-14; verdict revises this volume only when its strike lands", "UNCHARTED"),
+        ("Pig Latin decoder seat", "Denunciation table landed entire (13,145 rows; plates III.IX); verdict PENDING its strike, revises this volume only", "CONSTRUCTED / UNCHARTED"),
+        ("Pronunciation seat", "0 respellings in 13,145 entries; census and marks plates III.VIII", "ATTESTED / CONSTRUCTED probe"),
     ]
     for a, b, t in rows:
         p(f"- {a}: {b} [{t}]")
@@ -291,7 +304,9 @@ def apparatus_body():
       "plate; the 31-node plate stands superseded, marked not vanished), and the "
       "analytical chart set from the 2e and 5e analytics. The Scales of Ma'at "
       "frontispiece stands in Volume I as issued. Reasoning per plate is printed "
-      "beneath each; a plate without its reasoning is not shippable.")
+      "beneath each; a plate without its reasoning is not shippable. Cover, binding, "
+      "and set plates seat in the front apparatus; pronunciation plates follow the "
+      "differential as VIII and denunciation plates as IX.")
     plates = [(f"{HOME}/workspace/blacks-2e/oz-road-32-nodes.png",
                "Plate I — The Oz Road, 32 nodes. The roadmap of the work, current form; "
                "seated here because Brick 31 is this book's own road-end, now ruled.")]
@@ -337,7 +352,7 @@ def apparatus_body():
     pdf.output(out)
     return out
 
-def bind(parts, out, title, subject, vol_label):
+def bind(parts, out, title, subject, vol_label, footer_skip=0):
     readers = [PdfReader(x) for x in parts]
     total = sum(len(r.pages) for r in readers)
     writer = PdfWriter()
@@ -346,14 +361,17 @@ def bind(parts, out, title, subject, vol_label):
         for pg in r.pages:
             n += 1
             w, hgt = float(pg.mediabox.width), float(pg.mediabox.height)
-            ov = FPDF(unit="pt", format=(w, hgt)); ov.set_auto_page_break(False)
-            ov.add_page(); ov.set_font("helvetica", "", 8); ov.set_y(hgt - 26)
-            ov.cell(0, 10, f"- {vol_label} - {n} of {total} - | All Rights Reserved, "
-                           f"Without Prejudice | Flagpole of Claim and Coinage reserved",
-                    align="C")
-            tmp = "/tmp/footer-overlay.pdf"; ov.output(tmp)
             added = writer.add_page(pg)
-            added.merge_page(PdfReader(tmp).pages[0])
+            # Cover and binding plates are covers, not text pages:
+            # they count in the volume total but carry no footer.
+            if n > footer_skip:
+                ov = FPDF(unit="pt", format=(w, hgt)); ov.set_auto_page_break(False)
+                ov.add_page(); ov.set_font("helvetica", "", 8); ov.set_y(hgt - 26)
+                ov.cell(0, 10, f"- {vol_label} - {n} of {total} - | All Rights Reserved, "
+                               f"Without Prejudice | Flagpole of Claim and Coinage reserved",
+                        align="C")
+                tmp = "/tmp/footer-overlay.pdf"; ov.output(tmp)
+                added.merge_page(PdfReader(tmp).pages[0])
     writer.add_metadata({"/Title": title,
                          "/Author": "Johnathan 'Qasparr' Monroe",
                          "/Subject": subject})
@@ -363,37 +381,55 @@ def bind(parts, out, title, subject, vol_label):
 
 vols = [
     ("I", "THE DICTIONARY",
-     "THIS VOLUME: the reaudit/upgraded 2nd-edition interior as issued 2026-10-25, "
-     "bound unchanged between current-standards front matter and colophon. The Wells' "
-     "inserts print in place; their report stands in III.II, the Scale in Volume II, "
-     "the differential in III.VII.",
-     [f"{FIN}/blacks-2e-final-teachers-edition.pdf"],
+     "THIS VOLUME: cover, binding, and pronunciation cross-reference plates before "
+     "current-standards front matter; then the reaudit/upgraded 2nd-edition interior "
+     "as issued 2026-10-25, bound unchanged, and the colophon. The Wells' inserts "
+     "print in place; their report stands in III.II, the Scale in Volume II, the "
+     "differential in III.VII, pronunciation proof in III.VIII, and denunciation "
+     "plates in III.IX.",
+     [PLATE_ASSETS["cover_I"], PLATE_ASSETS["binding_I"],
+      PLATE_ASSETS["pronunciation_crossref"],
+      f"{FIN}/blacks-2e-final-teachers-edition.pdf"],
      "BLACKS-LAW-MAGVS-VOL-I-DICTIONARY.pdf"),
     ("II", "THE COMPANION",
-     "THIS VOLUME: the maximized Scale of Inquiry body entire — 4,423 full inquiries "
-     "and the 80-insert Held Register with proof and lift conditions — bound unchanged "
-     "between current-standards front matter and colophon. Its apparatus coordinate "
-     "stands in III.III.",
-     [f"{FIN}/companion-body.pdf"],
+     "THIS VOLUME: cover and binding plates before current-standards front matter; "
+     "then the maximized Scale of Inquiry body entire — 4,423 full inquiries and "
+     "the 80-insert Held Register with proof and lift conditions — bound unchanged, "
+     "and the colophon. Its apparatus coordinate stands in III.III; table plates "
+     "stand in III.VIII–IX.",
+     [PLATE_ASSETS["cover_II"], PLATE_ASSETS["binding_II"],
+      f"{FIN}/companion-body.pdf"],
      "BLACKS-LAW-MAGVS-VOL-II-COMPANION.pdf"),
     ("III", "THE APPARATUS",
-     "THIS VOLUME: the apparatus entire — full Wells report, Scale coordinate, "
-     "TABVLA, VESTIGATOR, Visual Plates, four-seat differential — recomputed live at "
-     "this binding. This is the volume that revises; the Pig Latin verdict seat "
-     "stands pending in IV.",
+     "THIS VOLUME: cover, binding, and set plates before current-standards front "
+     "matter; then the apparatus entire — full Wells report, Scale coordinate, "
+     "TABVLA, VESTIGATOR, Visual Plates, four-seat differential, pronunciation "
+     "plates (VIII), and denunciation plates (IX) — recomputed live at this "
+     "binding. This is the volume that revises; the Pig Latin verdict remains "
+     "pending, while its denunciation table stands seated entire.",
      None,  # body built below
      "BLACKS-LAW-MAGVS-VOL-III-APPARATUS.pdf"),
 ]
 
 for roman, name, desc, body_parts, fname in vols:
     front = front_matter(roman, name, desc)
-    body = body_parts if body_parts else [apparatus_body()]
+    if roman == "III":
+        parts = [PLATE_ASSETS["cover_III"], PLATE_ASSETS["binding_III"],
+                 PLATE_ASSETS["set"], front, apparatus_body(),
+                 *PLATE_ASSETS["pronunciation"],
+                 *PLATE_ASSETS["denunciation"]]
+    else:
+        # body_parts begins with this volume's plates, then its issued
+        # body; front matter seats between plates and body.
+        plate_count = 3 if roman == "I" else 2
+        parts = body_parts[:plate_count] + [front] + body_parts[plate_count:]
     colo = colophon(roman, name)
-    bind([front] + body + [colo], f"{OUT_DIR}/{fname}",
+    bind(parts + [colo], f"{OUT_DIR}/{fname}",
          f"Black's Law Dictionary 2nd Edition — MAGVS Teacher's Revision, "
          f"Finale Bound Set Volume {roman}: {name.title()}",
-         "Brick 31 ruled 2026-12-14: bound set. Full Wells, Scale of Inquiry "
+         "Brick 31 ruled 2026-12-14: bound set with cover, binding, set, "
+         "pronunciation, and denunciation plates. Full Wells, Scale of Inquiry "
          "maximized, Visual Plates, TABVLA + VESTIGATOR; interior as issued.",
-         f"Vol. {roman}")
+         f"Vol. {roman}", footer_skip=2)
 print("checks:", checks)
 # Live, Love, and let Love, Live. — 93

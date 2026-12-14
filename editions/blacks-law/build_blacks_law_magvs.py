@@ -6,13 +6,15 @@
 # (Greek, -ARR, All Rights Reserved, Without Prejudice).
 # Scientific Illuminism: Method of Science, Aim of Religion.
 #
-# MECHANISM: builds a new front/back apparatus (standards title block,
+# MECHANISM: cover and binding plates seat first; then a new
+# front/back apparatus (standards title block,
 # full Wells report, Scale of Inquiry maximized, TABVLA, VESTIGATOR
 # with checks recomputed live from the data JSONs, Visual Plates,
-# four-seat 2nd/5th differential), then binds it around the issued
+# four-seat 2nd/5th differential, pronunciation and denunciation
+# plates), then binds it around the issued
 # 2026-10-25 interior (3,735 pp, unchanged — issued works keep their
 # forms) and the Companion Full Scale of Inquiries body (1,393 pp),
-# and stamps resolving footers "— N of M —" on every page.
+# and stamps resolving footers "— N of M —" on text pages.
 # DOCTRINE: nothing issued is rewritten; the update rides as new
 # apparatus. Every gate prints reasoning + proof (2026-12-14 order).
 # All Rights Reserved without Prejudice.
@@ -23,6 +25,9 @@
 import json, os, re, hashlib
 from fpdf import FPDF
 from pypdf import PdfReader, PdfWriter
+from build_blacks_plates import ensure_plate_assets
+
+PLATE_ASSETS = ensure_plate_assets()
 
 HOME = os.path.expanduser("~")
 FIN = f"{HOME}/workspace/your_files/blacks-teachers-editions/final"
@@ -125,11 +130,12 @@ p(FLAGPOLE)
 p(INVOKE)
 p("EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause\n"
   "SPDX: LicenseRef-EE-ARR-FR-1.2")
-small("Brick 31 coordinate, printed plainly: the finale's form (single PDF versus bound "
-      "set) remains the founder's pen. This bookstore PDF is built as ordered 2026-12-14; "
-      "it does not settle the finale. The 2026-10-25 interior and the Companion body are "
-      "bound unchanged inside — issued works keep their forms; the update rides as new "
-      "apparatus before and after them.")
+small("Brick 31 coordinate, printed plainly: the founder ruled the finale a bound set "
+      "2026-12-14 (\"That's the play then\"). This 5,157-page bookstore PDF stands beside "
+      "that set as the one-object form. Cover and binding plates seat before this title "
+      "apparatus; pronunciation and denunciation table plates seat at Sections VIII–IX. "
+      "The 2026-10-25 interior and the Companion body are bound unchanged inside — "
+      "issued works keep their forms; the update rides as new apparatus around them.")
 
 sec("I. WHAT THIS EDITION IS — AND WHAT CHANGED")
 p("Prior state of record (proof, not claim): no bookstore listing for Black's existed "
@@ -144,7 +150,8 @@ p("This edition adds: the current title block with doctrine logo; the SP-ARR-001
   "the full Wells report (Section II); the Scale of Inquiry maximized and integrated "
   "as Part II of this single volume (Section III); TABVLA (Section IV) and VESTIGATOR "
   "(Section V) reporting, built new for Black's; interior Visual Plates (Section VI); "
-  "the four-seat 2nd/5th differential (Section VII); tier labels; a refreshed Table of "
+  "the four-seat 2nd/5th differential (Section VII); pronunciation plates (Section "
+  "VIII) and denunciation plates (Section IX); tier labels; a refreshed Table of "
   "Authorities and four-element test; resolving page footers on every page; and the "
   "closing Flagpole with the 93 line, absent from the prior main volume.")
 
@@ -203,7 +210,8 @@ rows = [
  ("Scan-limitation markers", "775 markers over 772 entries (132 strong, 643 candidate)", "DERIVED"),
  ("KJV diff", "1,424 exact; 176 partial; 8 corrected; 10 flagged; 1 wrong-ref; 2 out of court", "ATTESTED"),
  ("Brick-21 verification", "12,790 / 13,145 bodies = 97.30%", "ATTESTED"),
- ("Pig Latin decoder seat", "under test on this corpus by founder's order 2026-12-14; verdict pending its strike", "UNCHARTED"),
+ ("Pig Latin decoder seat", "denunciation table landed entire (13,145 rows; plates Section IX); verdict pending its strike", "CONSTRUCTED / UNCHARTED"),
+ ("Pronunciation seat", "0 respellings in 13,145 entries; census and marks plates Section VIII", "ATTESTED / CONSTRUCTED probe"),
 ]
 for a, b, t in rows:
     p(f"- {a}: {b} [{t}]")
@@ -233,8 +241,10 @@ p("Plates follow this section: the Oz Road (32 nodes, redrawn 2026-12-08 — the
   "analytical chart set from the 2e and 5e analytics (entries by letter, definition "
   "length, cross-reference resolution, 2e/5e survival). The Scales of Ma'at frontispiece "
   "(the founder's ruled cover for the main text) stands in the interior as issued. "
-  "Reasoning per plate is printed beneath each; a plate without its reasoning is not "
-  "shippable.")
+  "Reasoning per plate is printed beneath each; a plate without its reasoning is "
+  "shippable. The new cover and binding plates seat before this apparatus; "
+  "pronunciation plates follow the differential as Section VIII and denunciation "
+  "plates as Section IX.")
 
 plates = [
  (f"{HOME}/workspace/blacks-2e/oz-road-32-nodes.png",
@@ -276,16 +286,28 @@ p("Living Man: no headword of that form stands in either edition as held — the
   "edition is RESERVATION, quoted above — a conveyancing clause, parting from the UCC "
   "reservation-of-rights seat, and the parting is the finding.")
 
-sec("VIII. TABLE OF AUTHORITIES (CONDENSED)")
+# Sections VIII–IX are the pronunciation and denunciation plate
+# gatherings, bound between this apparatus part and the authorities
+# part below. The split keeps plate order true without rewriting
+# the issued interior or companion bodies.
+pdf.output(APPARATUS)
+pdf = Doc(orientation="P", unit="pt", format="Letter")
+pdf.set_auto_page_break(True, margin=64)
+pdf.add_font("serif", "", "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf")
+pdf.add_font("serif", "B", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf")
+pdf.add_font("serif", "I", "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf")
+page()
+sec("X. TABLE OF AUTHORITIES (CONDENSED)")
 p("Black's Law Dictionary, 2nd ed. (1910, public domain) — base text. Black's Law "
   "Dictionary, 5th ed. (1979) — four-seat differential citations only, fair use per "
   "founder's ruling 2026-12-14. King James Version — Scripture well court. UCC Article 1 "
-  "— reservation seat. House instruments: TABVLA, VESTIGATOR, Brick-21 scan-verification, "
+  "House instruments: TABVLA, VESTIGATOR, pronunciation census (VIII), "
+  "denunciation table and system (IX), Brick-21 scan-verification, "
   "Brick-22 Scale rebuild, census reconciliation, marker census. Standards: Teacher's "
   "Edition format; SP-ARR-001 v1.2; EE-ARR-FR 1.2. The interior's own Section VIII "
   "carries the fuller table as issued.")
 
-sec("IX. THE FOUR-ELEMENT TEST")
+sec("XI. THE FOUR-ELEMENT TEST")
 p("Inputs: the 1910 base parse (13,145 entries); four well-phase annotation sets "
   "(4,503 raw); rebuilt Scale inserts (4,423 + 80 held); census, marker, and KJV-diff "
   "data; plate assets; the issued interior and Companion bodies. Processes: well "
@@ -299,7 +321,7 @@ p("Inputs: the 1910 base parse (13,145 entries); four well-phase annotation sets
 p("PART I — THE INTERIOR AS ISSUED (2026-10-25) FOLLOWS. PART II — THE COMPANION "
   "FULL SCALE OF INQUIRIES — FOLLOWS THE INTERIOR. THE COLOPHON CLOSES THE VOLUME.", 11, "B")
 
-pdf.output(APPARATUS)
+pdf.output("/tmp/blacks-apparatus-after-tables.pdf")
 
 # ---------- colophon ----------
 pdf2 = Doc(orientation="P", unit="pt", format="Letter")
@@ -309,11 +331,13 @@ for st, fn in [("", "DejaVuSerif.ttf"), ("B", "DejaVuSerif-Bold.ttf"), ("I", "De
 pdf = pdf2
 page()
 sec("COLOPHON")
-p("Generated 2026-12-14 by the desk under the founder's order of that day: the bookstore "
-  "edition updated to current House Standards — full Wells, Scale of Inquiry maximized, "
-  "Visual Plates, TABVLA and VESTIGATOR reporting. Builder: build_blacks_law_magvs.py "
-  "beside this file in the bookshop. Interior and Companion bodies bound unchanged as "
-  "issued; apparatus new. Brick 31's finale form remains the founder's pen.")
+p("Generated 2026-12-14 by the desk under the founder's orders of that day: the "
+  "bookstore edition updated to current House Standards — full Wells, Scale of Inquiry "
+  "maximized, Visual Plates, TABVLA and VESTIGATOR reporting — with cover, binding, "
+  "pronunciation, and denunciation plates seated in their proper places. Builders: "
+  "build_blacks_law_magvs.py and build_blacks_plates.py beside this file in the "
+  "bookshop. Interior and Companion bodies bound unchanged as issued; apparatus new. "
+  "Brick 31 ruled the finale a bound set; this volume is the one-object form.")
 p("Authorship attributed exclusively to Johnathan 'Qasparr' Monroe "
   "(Greek, -ARR, All Rights Reserved, Without Prejudice).")
 p(INVOKE)
@@ -325,7 +349,11 @@ h("93 — Live, Love, and let Love, Live.", 13)
 pdf2.output("/tmp/blacks-colophon.pdf")
 
 # ---------- bind + resolving footers ----------
-parts = [APPARATUS, f"{FIN}/blacks-2e-final-teachers-edition.pdf",
+parts = [PLATE_ASSETS["cover_SINGLE"], PLATE_ASSETS["binding_SINGLE"],
+         APPARATUS, *PLATE_ASSETS["pronunciation"],
+         *PLATE_ASSETS["denunciation"],
+         "/tmp/blacks-apparatus-after-tables.pdf",
+         f"{FIN}/blacks-2e-final-teachers-edition.pdf",
          f"{FIN}/companion-body.pdf", "/tmp/blacks-colophon.pdf"]
 readers = [PdfReader(x) for x in parts]
 total = sum(len(r.pages) for r in readers)
@@ -335,19 +363,23 @@ for r in readers:
     for pg in r.pages:
         n += 1
         w, hgt = float(pg.mediabox.width), float(pg.mediabox.height)
-        ov = FPDF(unit="pt", format=(w, hgt)); ov.set_auto_page_break(False)
-        ov.add_page(); ov.set_font("helvetica", "", 8)
-        ov.set_y(hgt - 26)
-        ov.cell(0, 10, f"- {n} of {total} - | All Rights Reserved, Without Prejudice | "
-                       f"Flagpole of Claim and Coinage reserved", align="C")
-        tmp = "/tmp/footer-overlay.pdf"; ov.output(tmp)
         added = writer.add_page(pg)
-        added.merge_page(PdfReader(tmp).pages[0])
+        # Cover and binding plates count in the total but, as covers,
+        # carry no text-page footer.
+        if n > 2:
+            ov = FPDF(unit="pt", format=(w, hgt)); ov.set_auto_page_break(False)
+            ov.add_page(); ov.set_font("helvetica", "", 8)
+            ov.set_y(hgt - 26)
+            ov.cell(0, 10, f"- {n} of {total} - | All Rights Reserved, Without Prejudice | "
+                           f"Flagpole of Claim and Coinage reserved", align="C")
+            tmp = "/tmp/footer-overlay.pdf"; ov.output(tmp)
+            added.merge_page(PdfReader(tmp).pages[0])
 writer.add_metadata({
     "/Title": "Black's Law Dictionary 2nd Edition — MAGVS Teacher's Revision (Bookstore Edition)",
     "/Author": "Johnathan 'Qasparr' Monroe",
-    "/Subject": "Full Wells, Scale of Inquiry maximized, Visual Plates, TABVLA + VESTIGATOR; "
-                "interior as issued 2026-10-25, apparatus updated 2026-12-14",
+    "/Subject": "Cover and binding plates; full Wells, Scale of Inquiry maximized, "
+                "Visual Plates, TABVLA + VESTIGATOR, pronunciation and denunciation "
+                "plates; interior as issued 2026-10-25, apparatus updated 2026-12-14",
 })
 with open(OUT, "wb") as f: writer.write(f)
 print(f"BUILT {OUT}: {total} pages, {os.path.getsize(OUT):,} bytes")
