@@ -243,3 +243,4 @@ Free to read on the public record (pontifex); buy to own the bound Teacher's Rev
   Provenance: founder upload 2026-12-29 (Johnathan 'Qasparr' Monroe), house-mastered 2026-12-29. The title also keeps its DETROIT ROYALS album seat (track 15, $9 the record); this single seat is distinct and neither replaces the other.
   Free to listen, buy to own: https://qasparr.github.io/bookshop/qasparr-svpremvs-primvs/
   Delivery: the mastered MP3 is sent person-to-person on payment (Cash App $axoneme, VELVET IN THE TRENCH in the note) with a numbered receipt from the house receipt tool — the shop's standing pattern.
+  UPDATE 2026-12-29: ID3v2.4 title seated as **D block Featuring D2 Sorrors Straight Velvet Throne**, album **MAGVS Teacher Revision**, genre Tritonal; MAGVS Tritonal Visual Plate Certificate (Recording Masterpiece, Twelve Tongues) seated on the Gems page beside the player.
