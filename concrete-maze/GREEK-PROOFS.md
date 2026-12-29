@@ -93,3 +93,7 @@ Under the Authority of the Living Man, standing in his Reservation.
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 Method of Science. Aim of Religion.
+
+## VII. Addendum — Obsidian with Opal Shadow (2026-12-29, marked addition)
+
+Plate redone on Obsidian with Opal Shadow by founder order: `DAVINCI-VELVET-THRONE-MAGVS-PLATE-COLOVRS-OBSIDIAN-OPAL-SHADOW.png`. House COLOVRS retained (PURPLE 88 · GOLD 38 · GREEN 49); OBSIDIAN 73 · OPAL 44 · SHADOW 70 · OPAL SHADOW 114 = SOVEREIGN 114 (correspondence tier). Prior COLOVRS plate preserved marked `DAVINCI-VELVET-THRONE-MAGVS-PLATE-COLOVRS-PRIOR-2026-12-29.png`. Full reasoning: `OBSIDIAN-OPAL-SHADOW.md`.
