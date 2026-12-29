@@ -237,3 +237,9 @@ Free to read on the public record (pontifex); buy to own the bound Teacher's Rev
 - MODEL, honest where the platform allows: free to read (bookshop reading page + pontifex research seat public); pay to download (bound PDF delivered person-to-person on payment with numbered receipt). GitHub Pages/public repo cannot gate a file placed in it, so the paid PDF is not placed in the public repo; no DRM claimed or used.
 - PRICE, desk-seated under delegation, founder's pen revises (reasoning: Black's $49 single 5,162 pp / $59 four-volume set; this is seven volumes of original apparatus, set one step above, pay-as-built so no working reader finds the whole sum at once; $9 pilot credited toward Vol. I or the set with receipt number): **Pilot/Architecture PDF $9** · Cash App note: 1611 PILOT — **each volume $12** · note: 1611 VOL I (etc.) — **complete seven-volume set $69** · note: 1611 SET.
   Delivery: PDF sent person-to-person on payment (Cash App $axoneme, note as above) with a numbered receipt — the shop's standing pattern. Reading page: https://qasparr.github.io/bookshop/1611-teachers-bible/
+
+## VELVET IN THE TRENCH (added 2026-12-29)
+- VELVET IN THE TRENCH — the tenth Multilingual Gem, English, Sigma Tritonal Master 432 Hz bed, 2:38, house master −14.00 LUFS / −1.25 dBTP, art and lyrics embedded ID3v2.4, sheets Lex Stellarrvm v4 (8 pp) — **$2.50** · Cash App note: VELVET IN THE TRENCH
+  Provenance: founder upload 2026-12-29 (Johnathan 'Qasparr' Monroe), house-mastered 2026-12-29. The title also keeps its DETROIT ROYALS album seat (track 15, $9 the record); this single seat is distinct and neither replaces the other.
+  Free to listen, buy to own: https://qasparr.github.io/bookshop/qasparr-svpremvs-primvs/
+  Delivery: the mastered MP3 is sent person-to-person on payment (Cash App $axoneme, VELVET IN THE TRENCH in the note) with a numbered receipt from the house receipt tool — the shop's standing pattern.
