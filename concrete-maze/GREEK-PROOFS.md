@@ -10,7 +10,7 @@ Under the Authority of the Living Man, standing in his Reservation.
 
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
-Title kept exactly **Velvet Throne**. Master: −14.00 LUFS / −1.13 dBTP MP3 (`velvet-throne_sigma-tritonal-master-432hz.mp3`, as seated by the mastering slice; not re-measured in this slice, no ID3 touched here). Plate: `DAVINCI-VELVET-THRONE-MAGVS-PLATE.png` (1600×2000, code-set; generated DaVinci art as scenery only).
+Title kept exactly **Velvet Throne**. Master: −14.00 LUFS / −1.13 dBTP MP3 (`velvet-throne_sigma-tritonal-master-432hz.mp3`, as seated by the mastering slice; not re-measured in this slice, no ID3 touched here). Plate: `DAVINCI-VELVET-THRONE-MAGVS-PLATE-COLOVRS.png` (1600×2000, House COLOVRS purple/gold/green, code-set; generated DaVinci art as scenery only).
 
 ## I. Method — Inputs, Processes, Outputs, Tolerances
 
