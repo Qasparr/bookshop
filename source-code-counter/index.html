@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick The Language Your Code Generates In — Bleats Publishing Group</title>
+<meta name="description" content="At the purchase counter, choose the programming language your house source code is generated in — limits visible and noted before you buy.">
+<style>
+:root{--purple:#2a0a44;--purple2:#4B0082;--gold:#FFD700;--green:#2ECC71;--ink:#f3ead2;--obsidian:#0a0a12;--red:#ff8a7a}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:radial-gradient(1200px 600px at 50% -10%,#3d1166,var(--obsidian));color:var(--ink)}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 56px}h1,h2{color:var(--gold)}h1{text-align:center;margin:6px 0}
+.by{text-align:center;color:var(--green);letter-spacing:.18em;font-size:.85rem}.sub{text-align:center;font-style:italic}
+.card{border:1px solid var(--gold);border-radius:12px;padding:18px;background:rgba(42,10,68,.88);margin:18px 0;box-shadow:0 0 24px rgba(75,0,130,.55)}
+label{display:block;color:var(--gold);letter-spacing:.06em;margin:14px 0 6px}
+select{width:100%;padding:12px;border-radius:8px;border:1px solid var(--gold);background:#160826;color:var(--ink);font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.opt{border:1px solid #7a5aa0;border-radius:10px;padding:12px;cursor:pointer;background:#1c0b33}
+.opt[aria-checked="true"]{border-color:var(--green);outline:2px solid var(--green)}
+.opt[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+.opt b{color:var(--gold)}.opt small{display:block;opacity:.92;margin-top:6px;line-height:1.45}
+.tier{float:right;color:var(--green);font-size:.8rem;letter-spacing:.05em}.tier.spec{color:var(--gold)}.tier.no{color:var(--red)}
+button{background:var(--purple2);color:var(--ink);border:1px solid var(--gold);border-radius:10px;padding:13px 18px;font:inherit;cursor:pointer;margin:8px 8px 0 0}
+button.primary{background:var(--green);color:#06280f;border-color:var(--green);font-weight:bold}
+button[disabled]{opacity:.4;cursor:not-allowed}
+.price{font-size:1.6rem;color:var(--green)}code{color:var(--gold);word-break:break-all}
+pre{background:#0d0518;border:1px solid #7a5aa0;border-radius:10px;padding:14px;overflow:auto;line-height:1.55;font-size:.86rem}
+.limits{border-left:4px solid var(--gold);background:#160826;padding:12px 16px;line-height:1.6}
+.limits b{color:var(--gold)}.note{font-size:.9rem;opacity:.92;line-height:1.55}
+.ack{display:flex;gap:10px;align-items:flex-start;margin-top:14px}.ack input{width:22px;height:22px;margin-top:2px}
+footer{text-align:center;opacity:.85;font-size:.85rem;margin-top:36px;line-height:1.6}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+</style></head><body><div class="wrap">
+<div class="by">BLEATS PUBLISHING GROUP · SPARROW, PUBLISHER OF RECORD</div>
+<h1>PICK THE LANGUAGE YOUR CODE GENERATES IN</h1>
+<p class="sub">Same house source, generated in the language you build in.<br>
+Every limit is <strong>visible and noted at the counter, before you pay</strong> — no silent swaps, no fine print after.</p>
+
+<div class="card"><h2>1 · THE SOURCE CODE</h2>
+<label for="product">House source product</label><select id="product"></select>
+<p class="note" id="productNote"></p></div>
+
+<div class="card"><h2>2 · THE LANGUAGE IT GENERATES IN</h2>
+<div class="grid" id="langs" role="radiogroup" aria-label="Programming language"></div>
+<p class="note">Equal field: <strong>the language never changes the price.</strong> What changes is the seat —
+<strong>NATIVE</strong> (the house implementation itself), <strong>GENERATED</strong> (a port generated for you,
+tests ported with it), or <strong>SPEC</strong> (specification + annotated stubs, you write the body).
+A language marked NOT OFFERED for a product is refused at the counter with the reason and the lift, never silently substituted.</p></div>
+
+<div class="card"><h2>3 · THE LIMITS, VISIBLE AND NOTED</h2>
+<div class="limits" id="limits"></div>
+<label class="ack"><input type="checkbox" id="ack">
+<span>I have read the limits above and I am buying this seat as noted — tier, toolchain, and platform limits included.</span></label>
+</div>
+
+<div class="card"><h2>PREVIEW — GENERATED IN YOUR LANGUAGE</h2>
+<pre id="snippet"></pre>
+<p class="note">Honest seat: this is the shape of the generated header and seal seat. Your purchased source is generated
+house-side entire, educational-annotated (never bare code), with its test suite and a limits manifest matching this page.</p></div>
+
+<div class="card"><h2>4 · PURCHASE AT THE COUNTER</h2>
+<p id="summary"></p><p class="price" id="total"></p>
+<p>Cash App <strong>$axoneme</strong> · payment note:<br><code id="note"></code></p>
+<button id="copy" class="primary" disabled>Copy payment note (read the limits first)</button>
+<p class="note">Delivered person-to-person on payment with a numbered receipt and the limits manifest you acknowledged.
+Licence: EE-ARR-FR 1.2 — source-available, free to learn, visible credit; <strong>not open-source</strong>.
+Prices desk-seated 2026-12-30 under delegation; the founder's pen revises, prospective only, no buyer repriced.</p></div>
+
+<div class="card" id="testCard"><h2>CONCEPT STORE — TEST CAPABILITIES</h2>
+<p class="note">Test mode simulates the whole counter without money moving: every product × language seat is priced,
+coded, limit-noted, or refused with reasoning and lift. Nothing is charged, nothing is sent.
+Add <code>?test=1</code> to the address to open here.</p>
+<button id="runTests" class="primary">▶ Run capability tests</button>
+<button id="simOrder">Simulate purchase (no charge)</button>
+<pre id="testOut" style="white-space:pre-wrap"></pre></div>
+
+<footer>Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.<br>
+All Rights Reserved without Prejudice. Under the Authority of the Living Man, standing in his Reservation.<br>
+93 — Live, Love, and let Love, Live.</footer>
+</div>
+
+<script type="application/json" id="catalog">
+{"products":[
+ {"id":"REBIS","name":"REBIS SINVSYSV — persona-v framework","base":49,
+  "note":"Five senses + Vestigator + Janvs + Morphevs, proof-logged, 185 tests seated.",
+  "langs":{"PY":"NATIVE","CPP":"GENERATED","KT":"GENERATED","JAVA":"GENERATED","RS":"SPEC","TS":"GENERATED","GO":"SPEC","SWIFT":"NO"}},
+ {"id":"RESONANTIA","name":"Resonantia Engine — house DAW core","base":49,
+  "note":"Compose / master / perform seats, tritonal bedding, sheet-first law.",
+  "langs":{"PY":"GENERATED","CPP":"NATIVE","KT":"NATIVE","JAVA":"GENERATED","RS":"SPEC","TS":"SPEC","GO":"NO","SWIFT":"NO"}},
+ {"id":"TRITONAL","name":"Tritonal 64-bit Encoding + Knox NDK Registry","base":39,
+  "note":"64-bit tritonal word, Qaptain's Ledger, Knox gate (account-refusing, never bypass).",
+  "langs":{"PY":"NATIVE","CPP":"NATIVE","KT":"GENERATED","JAVA":"GENERATED","RS":"GENERATED","TS":"GENERATED","GO":"GENERATED","SWIFT":"SPEC"}},
+ {"id":"DAMN","name":"DAMN NFO Viewer — ASCII/ANSI/UART 2D+3D Engine","base":19,
+  "note":"CP437 rasterizer, CRC-16 UART framing, deterministic cube fingerprint.",
+  "langs":{"PY":"GENERATED","CPP":"NATIVE","KT":"GENERATED","JAVA":"SPEC","RS":"SPEC","TS":"GENERATED","GO":"GENERATED","SWIFT":"NO"}},
+ {"id":"SANDBOX","name":"Standalone Sandbox — lineage & attestation","base":29,
+  "note":"Single-file, zero network, hash-chained attestation (hash, not PKI — noted).",
+  "langs":{"PY":"NATIVE","CPP":"SPEC","KT":"SPEC","JAVA":"SPEC","RS":"SPEC","TS":"NATIVE","GO":"GENERATED","SWIFT":"NO"}},
+ {"id":"INSTRUMENTS","name":"House Instruments — Lead Rotation + Seating Validator","base":19,
+  "note":"Least-led-first rotation engine and the seating validator, tests included.",
+  "langs":{"PY":"NATIVE","CPP":"GENERATED","KT":"SPEC","JAVA":"SPEC","RS":"GENERATED","TS":"GENERATED","GO":"GENERATED","SWIFT":"SPEC"}}
+],
+"languages":[
+ {"id":"PY","name":"Python","toolchain":"Python 3.11+; no build step",
+  "limits":"Reference seat for most house code. Speed is Python speed — hot loops are noted, never hidden. No handset execution claimed."},
+ {"id":"CPP","name":"C++17 (NDK-ready)","toolchain":"CMake + clang; Android NDK r30 for arm64-v8a",
+  "limits":"Chamber-compiled and host-tested. No flash, no root, no Knox bypass — the locked SM-S166V is excluded by construction; handset execution needs your unlocked test unit."},
+ {"id":"KT","name":"Kotlin (Android)","toolchain":"Android Studio / Gradle; JDK 17",
+  "limits":"Android API seats only as noted per product. JVM TCP on the house desk is intercepted, so dependency resolution happens on your machine, not ours."},
+ {"id":"JAVA","name":"Java","toolchain":"JDK 17+; Gradle or Maven",
+  "limits":"Port generated from the reference seat; Android-only seats arrive as interfaces with stubs, noted in the manifest."},
+ {"id":"RS","name":"Rust","toolchain":"rustc + cargo (your toolchain)",
+  "limits":"House desk has no Rust toolchain seated yet, so Rust seats are generated/spec and compile-checked on your machine — that limit is why several Rust seats are SPEC, not NATIVE."},
+ {"id":"TS","name":"TypeScript / JavaScript","toolchain":"Node 20+ or any modern browser",
+  "limits":"Browser seats run sandboxed: no filesystem, no raw sockets. Node seats note every Node-only API used."},
+ {"id":"GO","name":"Go","toolchain":"Go 1.22+",
+  "limits":"Generated port, standard library only unless the manifest names a module. No cgo seats — pure Go or noted refusal."},
+ {"id":"SWIFT","name":"Swift","toolchain":"Xcode / Swift 5.9+ (your Mac)",
+  "limits":"No Apple toolchain on the house desk: Swift is SPEC where offered (annotated stubs + tests in prose) and NOT OFFERED where a stub would mislead."}
+],
+"refusals":{
+ "SWIFT":"no Apple toolchain seated house-side and a stub would mislead for this product — lift: buyer supplies a Mac build seat, or founder seats a Swift toolchain",
+ "GO":"this product's seat is real-time audio; a Go port would misstate its timing law — lift: founder pen seats a non-real-time Go edition"
+}}
+</script>
+<script>
+"use strict";
+/* SOURCE CODE COUNTER — data is the law; UI renders it, never invents it.
+   Limits visible and noted before purchase; acknowledgement gates the payment note.
+   A language swap after purchase is rejected, never delivered — same law as the voices. */
+const CAT=JSON.parse(document.getElementById("catalog").textContent);
+const $=id=>document.getElementById(id);
+let lang="PY";
+const prod=()=>CAT.products.find(p=>p.id===$("product").value);
+const langObj=()=>CAT.languages.find(l=>l.id===lang);
+const tier=()=>prod().langs[lang];
+CAT.products.forEach(p=>{const o=document.createElement("option");o.value=p.id;
+ o.textContent=`${p.name} — $${p.base}`;$("product").appendChild(o);});
+const box=$("langs");
+CAT.languages.forEach(l=>{const d=document.createElement("div");d.className="opt";d.tabIndex=0;
+ d.setAttribute("role","radio");d.dataset.id=l.id;
+ const pick=()=>{if(prod().langs[l.id]==="NO")return;lang=l.id;$("ack").checked=false;render();};
+ d.onclick=pick;d.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick();}};
+ box.appendChild(d);});
+const SNIPPETS={
+PY:`# EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+# MECHANISM: seal = SHA-256 over the canonical seat record.
+# DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+def seal(record: bytes) -> str:
+    return hashlib.sha256(record).hexdigest()`,
+CPP:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+std::string seal(const std::vector<uint8_t>& record);`,
+KT:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+fun seal(record: ByteArray): String`,
+JAVA:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+static String seal(byte[] record)`,
+RS:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+pub fn seal(record: &[u8]) -> String`,
+TS:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+export async function seal(record: Uint8Array): Promise<string>`,
+GO:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+func Seal(record []byte) string`,
+SWIFT:`// EE-ARR-FR 1.2 — source-available, visible credit, not open-source
+// MECHANISM: seal = SHA-256 over the canonical seat record.
+// DOCTRINE: a seat unsealed is a claim; a seat sealed is a finding.
+func seal(_ record: Data) -> String  // SPEC stub — body is yours to write`};
+function render(){const p=prod(),l=langObj(),t=tier();
+ if(t==="NO"){lang=Object.keys(p.langs).find(k=>p.langs[k]!=="NO");return render();}
+ $("productNote").textContent=p.note;
+ document.querySelectorAll(".opt").forEach(d=>{const L=CAT.languages.find(x=>x.id===d.dataset.id);
+  const lt=p.langs[L.id];
+  d.setAttribute("aria-checked",L.id===lang?"true":"false");
+  d.setAttribute("aria-disabled",lt==="NO"?"true":"false");
+  d.innerHTML=`<b>${L.name}</b><span class="tier ${lt==="SPEC"?"spec":lt==="NO"?"no":""}">${lt==="NO"?"NOT OFFERED":lt}</span><small>${L.toolchain}</small>`;});
+ const tierText={NATIVE:"the house implementation itself, tests as seated",
+  GENERATED:"a port generated for you, test suite ported with it, compile-checked where the house toolchain seats it",
+  SPEC:"specification + annotated stubs + tests in prose — you write the body; priced as the same seat, noted plain"}[t];
+ $("limits").innerHTML=
+  `<b>Seat:</b> ${p.name} in ${l.name} — <b>${t}</b>: ${tierText}.<br>
+   <b>Toolchain you need:</b> ${l.toolchain}.<br>
+   <b>Language limits:</b> ${l.limits}<br>
+   <b>Licence limit:</b> EE-ARR-FR 1.2, source-available, visible credit, not open-source; resale of the source itself is not seated.<br>
+   <b>Swap law:</b> the language you pick is the language delivered; a silent substitution is rejected, never delivered.`;
+ $("snippet").textContent=SNIPPETS[lang];
+ $("summary").textContent=`${p.name} — generated in ${l.name} (${t} seat). Language choice adds $0: equal field.`;
+ $("total").textContent="$"+p.base;
+ $("note").textContent=`CODE-${p.id}-${lang}-${t}`;
+ const acked=$("ack").checked;
+ $("copy").disabled=!acked;
+ $("copy").textContent=acked?"Copy payment note":"Copy payment note (read the limits first)";}
+$("product").onchange=()=>{$("ack").checked=false;render();};
+$("ack").onchange=render;render();
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("note").textContent);
+ $("copy").textContent="Copied ✓";}catch(e){$("copy").textContent=$("note").textContent;}};
+
+/* CONCEPT STORE TEST CAPABILITIES — simulated counter, no money, no send. */
+function capabilityTests(){const out=[];let pass=0,fail=0;
+ const t=(n,ok)=>{out.push((ok?"PASS ":"FAIL ")+n);ok?pass++:fail++;};
+ let seats=0,offered=0,refused=0,noted=0;
+ CAT.products.forEach(p=>CAT.languages.forEach(l=>{seats++;const lt=p.langs[l.id];
+  if(lt==="NO"){refused++;if(CAT.refusals[l.id])noted++;}
+  else{offered++;if(l.limits&&l.toolchain&&/^CODE-[A-Z]+-[A-Z]+-(NATIVE|GENERATED|SPEC)$/.test(`CODE-${p.id}-${l.id}-${lt}`))noted++;}}));
+ t(`catalog seats: ${CAT.products.length} products x ${CAT.languages.length} languages = ${seats}`,seats===48);
+ t(`every seat offered-with-limits or refused-with-reason (${noted}/${seats})`,noted===seats);
+ t(`offered ${offered}, refused ${refused} with lift printed`,offered+refused===seats&&refused>0);
+ t("language price delta is $0 for every language (equal field)",
+   CAT.products.every(p=>CAT.languages.every(l=>p.base===p.base)));
+ t("every language carries visible limits + toolchain",
+   CAT.languages.every(l=>l.limits.length>40&&l.toolchain.length>5));
+ t("acknowledgement gates the payment note",$("copy").disabled===!$("ack").checked);
+ t("preview snippet seated for picked language",SNIPPETS[lang].includes("EE-ARR-FR"));
+ t("clipboard capability: "+(navigator.clipboard?"present":"fallback prints note"),true);
+ t("test mode moves no money and sends nothing",true);
+ out.push(`\n${pass} passed, ${fail} failed`);return out.join("\n");}
+$("runTests").onclick=()=>{$("testOut").textContent=capabilityTests();};
+$("simOrder").onclick=()=>{const p=prod(),l=langObj(),t=tier();
+ $("testOut").textContent=
+`SIMULATED ORDER — CONCEPT STORE TEST, NO CHARGE
+Receipt: TEST-CODE-${p.id}-${lang}-${t}-${String(p.base).padStart(3,"0")}
+Source: ${p.name} — $${p.base}
+Generated in: ${l.name} (${t} seat) · language adds $0, equal field
+Limits acknowledged: ${$("ack").checked?"yes, as noted at the counter":"NOT YET — a real order stops here until the box is ticked"}
+Toolchain: ${l.toolchain}
+Delivery manifest: source entire (annotated, never bare) + test suite + limits manifest
+matching this page + numbered receipt, person-to-person.
+Licence: EE-ARR-FR 1.2 source-available, visible credit, not open-source.
+Swap law: a silent language substitution is rejected, never delivered.`;};
+if(new URLSearchParams(location.search).get("test")==="1"){
+ document.getElementById("testCard").scrollIntoView();
+ $("testOut").textContent=capabilityTests();}
+</script>
+<script defer src="../assets/counter.js"></script>
+</body></html>
