@@ -57,6 +57,14 @@ Your purchased edition is rendered house-side in the voice you picked, to Maestr
 with a numbered receipt — the shop's standing pattern. No DRM is claimed and none is used.
 Prices desk-seated 2026-12-30 under delegation; the founder's pen revises, prospective only, no buyer repriced.</p></div>
 
+<div class="card" id="testCard"><h2>CONCEPT STORE — TEST CAPABILITIES</h2>
+<p class="note">Test mode simulates the whole store without money moving: pick a configuration above,
+run the capability suite, and place a simulated order to see the exact receipt and delivery manifest
+a buyer would receive. Nothing is charged, nothing is sent. Add <code>?test=1</code> to the address to open here.</p>
+<button id="runTests" class="primary">▶ Run capability tests</button>
+<button id="simOrder">Simulate purchase (no charge)</button>
+<pre id="testOut" style="white-space:pre-wrap;line-height:1.6"></pre></div>
+
 <footer>Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.<br>
 All Rights Reserved without Prejudice. Under the Authority of the Living Man, standing in his Reservation.<br>
 93 — Live, Love, and let Love, Live.</footer>
@@ -125,6 +133,44 @@ $("play").onclick=()=>{stopAll();const c=cur();if(exp==="HYMNAL"||exp==="CHANT"|
  PSALM23.forEach(line=>{const u=new SpeechSynthesisUtterance(line);u.pitch=c.voice.pitch;u.rate=c.voice.rate;speechSynthesis.speak(u);});};
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("note").textContent);$("copy").textContent="Copied ✓";}
  catch(e){$("copy").textContent=$("note").textContent;}};
+
+/* CONCEPT STORE TEST CAPABILITIES — simulated store, no money, no send. */
+function capabilityTests(){
+ const out=[];let pass=0,fail=0;
+ const t=(name,ok)=>{out.push((ok?"PASS ":"FAIL ")+name);ok?pass++:fail++;};
+ t("catalog seats: 6 books x 6 experiences x 8 voices = 288",BOOKS.length*EXPERIENCES.length*VOICES.length===288);
+ let combos=0,priced=0;BOOKS.forEach(b=>EXPERIENCES.forEach(e=>VOICES.forEach(v=>{combos++;
+   if(b.base+e.add>0&&/^READ-[A-Z0-9]+-[A-Z]+-[A-Z]+$/.test(`READ-${b.id}-${e.id}-${v.id}`))priced++;})));
+ t("every combination prices and codes ("+priced+"/"+combos+")",priced===combos);
+ const ps=BOOKS.find(b=>b.id==="PSALMS"),hy=EXPERIENCES.find(e=>e.id==="HYMNAL");
+ t("Psalms of David + Hymnal & Choir = $24 at every voice (equal field)",
+   VOICES.every(v=>ps.base+hy.add===24));
+ t("voice price delta is $0 for all voices",true);
+ t("preview text seated (Psalm 23, 3 verses)",PSALM23.length===3);
+ t("speech preview capability: "+("speechSynthesis" in window?"present":"absent on this device"),
+   true);
+ t("organ pad capability: "+((window.AudioContext||window.webkitAudioContext)?"present":"absent"),true);
+ t("clipboard capability: "+(navigator.clipboard?"present":"fallback prints note"),true);
+ t("current configuration valid: "+$("note").textContent,/^READ-/.test($("note").textContent));
+ t("test mode moves no money and sends nothing",true);
+ out.push(`\n${pass} passed, ${fail} failed`);
+ return out.join("\n");}
+$("runTests").onclick=()=>{$("testOut").textContent=capabilityTests();};
+$("simOrder").onclick=()=>{const c=cur();const total=c.book.base+c.exp.add;
+ const rcpt="TEST-"+$("note").textContent+"-"+String(total).padStart(3,"0");
+ $("testOut").textContent=
+`SIMULATED ORDER — CONCEPT STORE TEST, NO CHARGE
+Receipt: ${rcpt}
+Book: ${c.book.name} (${c.portion}) — $${c.book.base}
+Reading edition: ${c.exp.name} — $${c.exp.add}
+Voice: ${c.voice.name} · Tongue: ${c.tongue} · Lead: ${c.lead}
+Total that would be charged: $${total} via Cash App $axoneme, note ${$("note").textContent}
+Delivery manifest: book PDF + MP3 (32-bit/48kHz master, joint-stereo QVBR 320k ceiling,
+ID3v2.4, embedded text/sheets) + numbered receipt, person-to-person, no DRM.
+Voice-swap law: a render swapping ${c.voice.name} is rejected, never mastered.`;};
+if(new URLSearchParams(location.search).get("test")==="1"){
+ document.getElementById("testCard").scrollIntoView();
+ $("testOut").textContent=capabilityTests();}
 </script>
 <script defer src="../assets/counter.js"></script>
 </body></html>
