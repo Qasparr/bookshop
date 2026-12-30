@@ -31,9 +31,13 @@ Center, French V2 Left, Punjabi V1 Center romanized, Swahili V3
 Right, Brightmoor cadence, hood slang intact in Moorish); bar 2
 Lilith alone in her own dialect and
 accent (low, calm, sovereign); bar 3 Choir alone in classical
-Catholic chant, rotation Latin, Greek, Babalonian. Violins
-arpeggiate D-F-A-D per cell, 808 on every cell head, 93 BPM, 432 Hz
-tritonal bed. Headers and glosses never sung. Do not swap voices.
+Catholic chant, rotation Latin, Greek, Babalonian. Violins lead, arpeggiating D-F-A-D per cell over symphony
+orchestra and choir; grand piano supports the cadence; hihats
+bounce sixteenths, kick and 808 on every cell head, toms fill
+cell turns, cymbals crash cell heads 1 and 8; 93 BPM, 432 Hz
+tritonal bed. Dance bars are the break option seated in the
+sheets; the 93-bar master spec (MASTER-SPEC.md) counts bars
+1-93, dance not inside the 93 unless the founder orders extended. Headers and glosses never sung. Do not swap voices.
 [END PERFORMANCE METADATA]
 
 ## I. The arpeggio law, corrected

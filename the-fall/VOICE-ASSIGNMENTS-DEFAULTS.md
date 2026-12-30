@@ -54,7 +54,8 @@ reasoning inline, intent unclaimed.
 THE FALL is **Gangsta Rap** proper: claim first, internal
 multisyllabic rhymes, punchline law, crew braggadocio, refusal
 signature (fuck a cage, fuck a leash), Detroit bounce, violins lead
-over full orchestra. **GANGSTA 69 · RAP 35 · EMCEE 31 = FALL 31 ·
+over symphony orchestra, grand piano supports, hihats, kick,
+toms, and cymbals seated by name (§VIII). **GANGSTA 69 · RAP 35 · EMCEE 31 = FALL 31 ·
 BLUEPRINT 117 · CREW 49 = HOOK 49 · STYLE 81 = SWAHILI 81 ·
 PUNCHLINE 102 = STRAIGHT 102 · HUSTLE 85 = CONVOKE 85.**
 Emcee Blueprints B1–B8 are seated in the LYRICS.md syllabus and
@@ -163,6 +164,27 @@ seated form, used in THE FALL sheets and every sheet after:
   tongue seated in its section header; glosses never sung; no render
   or ear verdict claimed; prior sheets preserved marked, never
   vanished.
+
+## VIII. Arrangement and master seats (founder update, 2026-12-30)
+
+Symphony orchestra and choir entire; **violins lead**; **grand
+piano supports** — harmonic bed, low octaves, arpeggiated answers,
+never the lead; **hihats** bounce sixteenths with open-hat answers;
+**kick** downbeat and bounce syncopation, 808 under as seated;
+**toms** fill every section turn; **cymbals** crash hook heads and
+swell the choir bridge. Section map and reject law in LYRICS.md
+metadata and MASTER-SPEC.md. Master: **93 bars, 93 BPM, 4/4,
+4:00; 22-bit pre-encode word length** (MP3 carries no PCM bit
+depth — the honest seat, printed, never rescued); **MP3 joint
+stereo, QVBR quality 0, 320 kbps ceiling, 48 kHz; full ID3v2.4
+tags** with USLT embedded lyrics carrying Syllabus and Full
+Sheets text and the Full Sheets PDF embedded GEOB. No master
+claimed, no announcement until master and founder ear verdict.
+
+Weighings: **SYMPHONY 135 · PIANO 55 · HIHATS 65 = METHOD 65 ·
+KICK 34 · TOMS 67 · CYMBALS 75 · JOINT 68 · STEREO 82 = TONGUE 82 ·
+MASTER 76 = INVOKE 76 · SYLLABUS 111 · SHEETS 76.** Correspondence
+tier; reasoning inline, intent unclaimed.
 
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All
 Rights Reserved, Without Prejudice. Right of claim hereby reserved and

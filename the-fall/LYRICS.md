@@ -8,10 +8,15 @@ XXX day of December, Dies Mercurii, Sol in Capricorn,
 Anno V:xii e.n. (2026 e.v.)
 
 **Sorrors of the Straight featuring Lilith**
-Babalon Tongue recreation · full orchestra, choir, violins lead
+Babalon Tongue recreation · symphony orchestra, choir, violins lead,
+grand piano supports, hihats, kick, toms, cymbals
 Explicit XXX, raw, uncut, adult · Detroit bounce · **Gangsta Rap**
 93 BPM · D minor to D major · 93 bars = 77 verse + 16 chorus, counted 1–93
-Redrafted 2026-12-30: correct language sets — Sorrors Moorish,
+Updated 2026-12-30: symphony orchestra and choir, violins lead,
+grand piano supports, hihats/kick/toms/cymbals seated by name;
+93-bar 22-bit joint stereo 320k QVBR MP3 master spec with full
+ID3v2.4 tags, embedded lyrics with Syllabus and Full Sheets
+(MASTER-SPEC.md). Redrafted 2026-12-30: correct language sets — Sorrors Moorish,
 French, Punjabi, Swahili — verses rebuilt on the house Emcee
 Blueprints, crew style and genre properly Gangsta Rap. Prior sheets
 preserved marked: LYRICS-PRIOR-GANGSTA-REDRAFT-2026-12-30.md and
@@ -23,9 +28,27 @@ Under the Authority of the Living Man, standing in his Reservation.
 [BEGIN PERFORMANCE METADATA — INSTRUCTIONS ONLY, DO NOT SING OR SPEAK]
 GENRE: Gangsta Rap, Detroit bounce. Hard, confrontational,
 braggadocio delivery; internal rhymes and punchlines land on the
-downbeat; ad-lib energy in the voice, never extra words. Violins
-lead over full orchestra, 808 and bounce drums under, choir chant
-pads only where seated.
+downbeat; ad-lib energy in the voice, never extra words.
+ARRANGEMENT (founder update 2026-12-30): SYMPHONY ORCHESTRA and
+CHOIR entire; VIOLINS LEAD the Fall figure and the cadence
+arpeggio above every section; GRAND PIANO SUPPORTS — harmonic bed,
+low octaves and arpeggiated support under the verses, answering the
+violins, never taking the lead from them. Detroit bounce kit seated
+by name: HIHATS (bounce sixteenths, open-hat answers at bar ends),
+KICK (downbeat and bounce syncopation, 808 under it as seated),
+TOMS (fills at every section turn), CYMBALS (crashes on hook heads,
+swells under the choir bridge). Choir chant pads and bridge/outro
+only, Latin/Greek/Babalonian, never the hook. Section seats:
+bars 1-21 violins lead + grand piano support + hihats/kick, toms
+into the hook; bars 22-29 and 51-58 cymbal crash on the hook head,
+violins arpeggiate D-F-A over the sung hook, grand piano supports
+the cadence; bars 30-50 piano and violins thin under Lilith, kick
+and hihats hold the bounce, toms answer her bars; bars 59-79 full
+kit, tom fills between tag-team answers; bars 80-93 bounce kit
+falls away, cymbal swells, grand piano and violins carry the choir
+chant to the verdict. A render missing any named seat — symphony
+orchestra, choir, violins lead, grand piano support, hihats, kick,
+toms, cymbals — is rejected, never mastered.
 Voice map (house defaults, unmoving — VOICE-ASSIGNMENTS-DEFAULTS.md):
 V1 Sorror Center, lead: MOORISH English dialect AND PUNJABI
 (romanized; the section header declares which tongue each bar is
@@ -78,6 +101,19 @@ any voice, tongue, accent, or genre.
   rotating, every answer tops the bar before it.
 - **B8 Chant outro:** bridge choir only, Latin/Greek/Babalonian
   classical Catholic chant; the bounce drops, the verdict stands.
+- **Arrangement seats:** symphony orchestra and choir entire;
+  violins lead; grand piano supports (harmonic bed, low octaves,
+  arpeggiated answers, never the lead); hihats bounce sixteenths;
+  kick downbeat/syncopation with 808 under; toms fill section
+  turns; cymbals crash hook heads and swell the bridge. Full
+  section-by-section seat map in the metadata block and
+  MASTER-SPEC.md.
+- **Master spec:** 93 bars at 93 BPM 4/4 = 4:00; 22-bit
+  pre-encode master (MP3 carries no PCM bit depth — honest seat);
+  MP3 joint stereo, QVBR quality 0, 320 kbps ceiling, 48 kHz;
+  full ID3v2.4 tags, USLT embedded lyrics with Syllabus and Full
+  Sheets text, Full Sheets PDF embedded GEOB, APIC art. No master
+  claimed; no announcement until master and ear verdict.
 - **Form:** Intro/Verse I (Sorrors, bars 1–21) · Hook (Sorrors sung,
   22–29) · Verse II (Lilith featured, 30–50) · Hook (51–58) ·
   Verse III (tag-team, 59–79) · Bridge/Outro (choir chant, 80–93).
@@ -88,6 +124,9 @@ any voice, tongue, accent, or genre.
 - **Weighings:** THE FALL 64 = VOCARE 64 · GANGSTA 69 · RAP 35 ·
   EMCEE 31 = FALL 31 · BLUEPRINT 117 · CREW 49 = HOOK 49 ·
   STYLE 81 = SWAHILI 81 · PUNCHLINE 102 = STRAIGHT 102 ·
+  SYMPHONY 135 · PIANO 55 · HIHATS 65 = METHOD 65 · KICK 34 ·
+  TOMS 67 · CYMBALS 75 · JOINT 68 · STEREO 82 = TONGUE 82 ·
+  MASTER 76 = INVOKE 76 · SYLLABUS 111 · SHEETS 76 ·
   HUSTLE 85 = CONVOKE 85 · VOICE 54 = FRENCH 54 = DIALECT 54 ·
   MOORISH 97 · PUNJABI 73 · BRIGHTMOOR 125 · TRITONAL 109 ·
   CHANT 46 = GREEK 46 = ACCENT 46 · LATIN 56 = WILL 56 ·
@@ -236,7 +275,9 @@ any voice, tongue, accent, or genre.
 
 - Genre seat: Gangsta Rap proper — claim first, internal multis,
   punchline law, crew braggadocio, refusal signature, Detroit
-  bounce; orchestra and violins lead, choir chant pads/outro only.
+  bounce; symphony orchestra and choir, violins lead, grand piano
+  supports, hihats/kick/toms/cymbals seated by name, choir chant
+  pads/outro only. Master spec in MASTER-SPEC.md.
 - Sorrors rotation: Moorish (V1 Center) → French (V2 Left) →
   Punjabi (V1 Center, romanized, glossed) → Swahili (V3 Right),
   Brightmoor cadence under all four, hood slang intact in Moorish,

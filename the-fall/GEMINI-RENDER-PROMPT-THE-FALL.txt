@@ -1,22 +1,46 @@
 THE FALL — Sorrors of the Straight featuring Lilith
 Gemini render prompt, generated from VOICE-ASSIGNMENTS-DEFAULTS.md
 (founder order 2026-12-30; Punjabi fourth tongue; Gangsta Rap
-redraft same day). Copy-paste entire file. Metadata is instructions
+redraft; symphony/master-spec update same day). Copy-paste entire file. Metadata is instructions
 only; it must not be sung, spoken, or put in track tags.
 No announcement until master.
 
 STYLE: Gangsta Rap proper, explicit XXX raw uncut adult Detroit
-bounce, 93 BPM, D minor to D major, full orchestra, violins lead,
-choir chant pads, 808 under orchestra. Tritonal tuning A4=432 Hz.
+bounce, 93 BPM, D minor to D major, SYMPHONY ORCHESTRA and CHOIR,
+VIOLINS LEAD, GRAND PIANO SUPPORTS, HIHATS, KICK, TOMS, CYMBALS
+seated by name, 808 under the kick. Tritonal tuning A4=432 Hz.
+Render target: 93 bars exactly (4:00 at 93 BPM); master encode
+22-bit pre-encode, MP3 joint stereo QVBR 320k ceiling, full
+ID3v2.4 with embedded lyrics/Syllabus/Full Sheets — encode and
+tags are house-side after the render, never sung, never in the
+render input beyond this delimited metadata.
 Hard confrontational braggadocio delivery, internal rhymes,
 punchlines on the downbeat, hood slang intact, never cleaned.
 
 [BEGIN PERFORMANCE METADATA — INSTRUCTIONS ONLY, DO NOT SING OR SPEAK]
 GENRE: Gangsta Rap, Detroit bounce. Hard, confrontational,
 braggadocio delivery; internal rhymes and punchlines land on the
-downbeat; ad-lib energy in the voice, never extra words. Violins
-lead over full orchestra, 808 and bounce drums under, choir chant
-pads only where seated.
+downbeat; ad-lib energy in the voice, never extra words.
+ARRANGEMENT (founder update 2026-12-30): SYMPHONY ORCHESTRA and
+CHOIR entire; VIOLINS LEAD the Fall figure and the cadence
+arpeggio above every section; GRAND PIANO SUPPORTS — harmonic bed,
+low octaves and arpeggiated support under the verses, answering the
+violins, never taking the lead from them. Detroit bounce kit seated
+by name: HIHATS (bounce sixteenths, open-hat answers at bar ends),
+KICK (downbeat and bounce syncopation, 808 under it as seated),
+TOMS (fills at every section turn), CYMBALS (crashes on hook heads,
+swells under the choir bridge). Choir chant pads and bridge/outro
+only, Latin/Greek/Babalonian, never the hook. Section seats:
+bars 1-21 violins lead + grand piano support + hihats/kick, toms
+into the hook; bars 22-29 and 51-58 cymbal crash on the hook head,
+violins arpeggiate D-F-A over the sung hook, grand piano supports
+the cadence; bars 30-50 piano and violins thin under Lilith, kick
+and hihats hold the bounce, toms answer her bars; bars 59-79 full
+kit, tom fills between tag-team answers; bars 80-93 bounce kit
+falls away, cymbal swells, grand piano and violins carry the choir
+chant to the verdict. A render missing any named seat — symphony
+orchestra, choir, violins lead, grand piano support, hihats, kick,
+toms, cymbals — is rejected, never mastered.
 Voice map (house defaults, unmoving — VOICE-ASSIGNMENTS-DEFAULTS.md):
 V1 Sorror Center, lead: MOORISH English dialect AND PUNJABI
 (romanized; the section header declares which tongue each bar is
@@ -231,6 +255,9 @@ any voice, tongue, accent, or genre.
 
 
 FINAL CHECK BEFORE RENDER: Genre Gangsta Rap, never softened.
+Arrangement: symphony orchestra, choir, violins lead, grand
+piano supports, hihats, kick, toms, cymbals — every named seat
+present or the render is rejected. 93 bars exactly.
 V1 Moorish and Punjabi only (header declares the bar's tongue, same
 voice), V2 French only, V3 Swahili only, hook sung by all three
 Sorrors in harmony rotating Moorish, French, Punjabi, Swahili,
