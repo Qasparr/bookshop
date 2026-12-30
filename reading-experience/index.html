@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick How The Book Is Read — Bleats Publishing Group</title>
+<meta name="description" content="Choose the book, the reading experience, and any house voice. Psalms of David in a Hymnal and Choir experience, and every book the way you wish to hear it.">
+<style>
+:root{--purple:#2a0a44;--purple2:#4B0082;--gold:#FFD700;--green:#2ECC71;--ink:#f3ead2;--obsidian:#0a0a12}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:radial-gradient(1200px 600px at 50% -10%,#3d1166,var(--obsidian));color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:28px 18px 56px}h1,h2{color:var(--gold)}h1{text-align:center;margin:6px 0}
+.by{text-align:center;color:var(--green);letter-spacing:.18em;font-size:.85rem}.sub{text-align:center;font-style:italic}
+.card{border:1px solid var(--gold);border-radius:12px;padding:18px;background:rgba(42,10,68,.88);margin:18px 0;box-shadow:0 0 24px rgba(75,0,130,.55)}
+label{display:block;color:var(--gold);letter-spacing:.06em;margin:14px 0 6px}
+select,input{width:100%;padding:12px;border-radius:8px;border:1px solid var(--gold);background:#160826;color:var(--ink);font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.opt{border:1px solid #7a5aa0;border-radius:10px;padding:12px;cursor:pointer;background:#1c0b33}
+.opt[aria-checked="true"]{border-color:var(--green);outline:2px solid var(--green)}
+.opt b{color:var(--gold)}.opt .p{color:var(--green);float:right}.opt small{display:block;opacity:.9;margin-top:6px;line-height:1.45}
+button{background:var(--purple2);color:var(--ink);border:1px solid var(--gold);border-radius:10px;padding:13px 18px;font:inherit;cursor:pointer;margin:8px 8px 0 0}
+button.primary{background:var(--green);color:#06280f;border-color:var(--green);font-weight:bold}
+.price{font-size:1.6rem;color:var(--green)}code{color:var(--gold);word-break:break-all}
+.psalm{font-size:1.08rem;line-height:1.75}.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.part{border-left:3px solid var(--green);padding:6px 10px;background:#160826}.part b{color:var(--gold)}
+.note{font-size:.9rem;opacity:.92;line-height:1.55}footer{text-align:center;opacity:.85;font-size:.85rem;margin-top:36px;line-height:1.6}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+</style></head><body><div class="wrap">
+<div class="by">BLEATS PUBLISHING GROUP · SPARROW, PUBLISHER OF RECORD</div>
+<h1>PICK HOW THE BOOK IS READ</h1>
+<p class="sub">Say: <em>“Read The Psalms of David — but in a Hymnal and Choir experience.”</em><br>
+Then pick any house voice you prefer, and purchase the book the way you wish to hear it.</p>
+
+<div class="card"><h2>1 · THE BOOK</h2>
+<label for="book">Book</label><select id="book"></select>
+<label for="portion">Portion</label><select id="portion">
+<option value="Whole book">Whole book</option><option value="Selected chapters">Selected chapters (name them in your payment note)</option>
+<option value="One chapter">One chapter (name it in your payment note)</option></select>
+</div>
+
+<div class="card"><h2>2 · THE READING EXPERIENCE</h2><div class="grid" id="experiences" role="radiogroup" aria-label="Reading experience"></div></div>
+
+<div class="card"><h2>3 · THE HOUSE VOICE</h2>
+<label for="voice">Any house voice you prefer — same price, equal field</label><select id="voice"></select>
+<label for="tongue">Tongue</label><select id="tongue"></select>
+<label for="lead">Lead instrument (Maestro default, rotation seated)</label><select id="lead"></select>
+<p class="note" id="voiceNote"></p></div>
+
+<div class="card"><h2>PREVIEW — PSALM 23, AS YOU PICKED IT</h2>
+<div id="preview"></div>
+<button id="play" class="primary">▶ Hear a preview</button><button id="stop">■ Stop</button>
+<p class="note">Honest seat: the preview uses your browser's voice and a simple organ pad so you can feel the shape.
+Your purchased edition is rendered house-side in the voice you picked, to Maestro / Paganini quality —
+32-bit / 48 kHz master, joint-stereo QVBR MP3 (320 kbps ceiling), full ID3v2.4 tags, embedded text and sheets.</p></div>
+
+<div class="card"><h2>4 · PURCHASE IT THE WAY YOU WISH</h2>
+<p id="summary"></p><p class="price" id="total"></p>
+<p>Cash App <strong>$axoneme</strong> · payment note:<br><code id="note"></code></p>
+<button id="copy" class="primary">Copy payment note</button>
+<p class="note">Your book (PDF) and your reading edition (MP3 + sheets) are delivered person-to-person on payment,
+with a numbered receipt — the shop's standing pattern. No DRM is claimed and none is used.
+Prices desk-seated 2026-12-30 under delegation; the founder's pen revises, prospective only, no buyer repriced.</p></div>
+
+<footer>Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.<br>
+All Rights Reserved without Prejudice. Under the Authority of the Living Man, standing in his Reservation.<br>
+93 — Live, Love, and let Love, Live.</footer>
+</div>
+<script>
+"use strict";
+/* READING EXPERIENCE PICKER — data is the law; UI renders it, never invents it.
+   Voice defaults and swap law: a render that swaps the picked voice is rejected, never mastered. */
+const BOOKS=[
+ {id:"PSALMS",name:"The Psalms of David",base:12,note:"1611 Teacher's Edition, Poetry / Wisdom volume"},
+ {id:"1611PILOT",name:"1611 Teacher's Edition — Pilot / Architecture",base:9,note:"Genesis 1:1–5 pilot and corpus map"},
+ {id:"1611VOL",name:"1611 Teacher's Edition — One Volume (I–VII)",base:12,note:"Name the volume in your payment note"},
+ {id:"1611SET",name:"1611 Teacher's Edition — Complete Seven-Volume Set",base:69,note:"Every volume as built, pilot credited"},
+ {id:"QURAN",name:"Arabic Teacher's Editions — Qur'an Pilot",base:9,note:"Tanzil Arabic, Pickthall English"},
+ {id:"LIBEROZ",name:"Liber Oz — The Lilith Revision",base:9,note:"36 verses, six gates, one arch"}];
+const EXPERIENCES=[
+ {id:"HYMNAL",name:"Hymnal & Choir",add:12,desc:"The text sung as hymnody: verses in hymn meter, House Choir answering in parts, organ and strings beneath. The Psalms the way a congregation carries them."},
+ {id:"PLAIN",name:"Plain Reading",add:6,desc:"One voice, the text entire, no bed, no ornament. The words standing on their own feet."},
+ {id:"TEACHER",name:"Teacher's Edition Reading",add:9,desc:"Text plus the insert apparatus read in place — Wells, tiers, reasoning inline, empty seats named honest."},
+ {id:"CHANT",name:"Classical Chant",add:12,desc:"Classical Catholic chant seat: Latin, Greek, and Babalonian rotation where the text bears it, choir never rapping, never the hook."},
+ {id:"BOUNCE",name:"Detroit Bounce Spoken Word",add:9,desc:"Brightmoor cadence, hood slang intact where the voice seats it, bounce in the phrasing — the text carried Detroit-native."},
+ {id:"ORCHESTRA",name:"Symphony Reading",add:12,desc:"Berlin current standard, Vienna fallback declared; violins lead (Paganini), grand piano supports (Liszt), Maestro default."}];
+const VOICES=[
+ {id:"QVEEN",name:"Qveen Bee",pitch:1.15,rate:.96,note:"Eve flow, Da Brat linguistics, Lauryn Hill vocals — one Persona, soprano seat."},
+ {id:"LILITH",name:"Lady Lilith",pitch:.82,rate:.9,note:"The Mother Tongue, own dialect and accent, low / calm / sovereign."},
+ {id:"CHOIR",name:"House Choir",pitch:1.0,rate:.82,note:"Classical Catholic chant seat, Latin / Greek / Babalonian."},
+ {id:"QASPARR",name:"Qasparr",pitch:.9,rate:.95,note:"Imagined synthetic voice pilot seat, never a recording or clone."},
+ {id:"SAGE",name:"Sage Archer",pitch:1.05,rate:.97,note:"Crown Fire hook seat, the TRAVEL voice."},
+ {id:"SORRORS",name:"Sorrors of the Straight",pitch:.95,rate:1.0,note:"Detroit-native Brightmoor Moorish English, hood slang intact; Moorish / French / Punjabi / Swahili."},
+ {id:"DBLOK",name:"D-BLOK featuring D²",pitch:.88,rate:.98,note:"Concrete Maze crew seat, Bleats TTS conditional until real voices supplied."},
+ {id:"BANSHEE",name:"BANSHEE",pitch:1.2,rate:1.0,note:"Featured Voices Aquarius signal seat, ride-or-die voice."}];
+const TONGUES=["English (1611 text)","Moorish","French","Punjabi","Swahili","Greek","Hebrew","Arabic","Latin","Babalonian (13th Mother-tongue)"];
+const LEADS=["Rotation assigns (least-led-first)","Violins — Paganini","Grand Piano — Liszt","Cello — Casals","Trumpet — Armstrong","Saxophone — Coltrane","Harp — Grandjany","Organ — Bach","Kora — Diabate","Dhol","Voice alone"];
+const PSALM23=["The LORD is my shepherd; I shall not want.","He maketh me to lie down in green pastures: he leadeth me beside the still waters.","He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake."];
+const $=id=>document.getElementById(id);
+let exp="HYMNAL";
+function fill(id,items,fn){const s=$(id);items.forEach((x,i)=>{const o=document.createElement("option");o.value=x.id||x;o.textContent=fn(x);s.appendChild(o);});}
+fill("book",BOOKS,b=>`${b.name} — $${b.base}`);
+fill("voice",VOICES,v=>v.name); fill("tongue",TONGUES,t=>t); fill("lead",LEADS,t=>t);
+const box=$("experiences");
+EXPERIENCES.forEach(e=>{const d=document.createElement("div");d.className="opt";d.tabIndex=0;d.setAttribute("role","radio");
+ d.dataset.id=e.id;d.innerHTML=`<b>${e.name}</b><span class="p">+$${e.add}</span><small>${e.desc}</small>`;
+ const pick=()=>{exp=e.id;render();};d.onclick=pick;d.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();pick();}};
+ box.appendChild(d);});
+function cur(){return{book:BOOKS.find(b=>b.id===$("book").value),exp:EXPERIENCES.find(e=>e.id===exp),
+ voice:VOICES.find(v=>v.id===$("voice").value),tongue:$("tongue").value,lead:$("lead").value,portion:$("portion").value};}
+function render(){const c=cur();
+ document.querySelectorAll(".opt").forEach(d=>d.setAttribute("aria-checked",d.dataset.id===exp?"true":"false"));
+ $("voiceNote").textContent=c.voice.note+" A render that swaps this voice is rejected, never mastered.";
+ const hymnal=exp==="HYMNAL"||exp==="CHANT";
+ $("preview").innerHTML=`<p class="psalm">${PSALM23.join("<br>")}</p>`+(hymnal?
+  `<div class="parts">${["Soprano — melody, hymn meter","Alto — harmony beneath","Tenor — answering line","Bass — foundation, organ pedal"].map(p=>{const[a,b]=p.split(" — ");return `<div class="part"><b>${a}</b><br>${b}</div>`;}).join("")}</div>
+   <p class="note">Hymnal seat: each verse sung, choir answering, congregation line printed in the sheets.</p>`:
+  `<p class="note">${c.exp.name} seat: ${c.voice.name} carries the text entire, ${c.tongue}.</p>`);
+ const total=c.book.base+c.exp.add;
+ $("summary").textContent=`${c.book.name} (${c.portion}) — ${c.exp.name} experience, voice of ${c.voice.name}, ${c.tongue}, lead: ${c.lead}. Book $${c.book.base} + reading edition $${c.exp.add}.`;
+ $("total").textContent="$"+total;
+ $("note").textContent=`READ-${c.book.id}-${c.exp.id}-${c.voice.id}`;}
+["book","voice","tongue","lead","portion"].forEach(id=>$(id).onchange=render);render();
+let ctx=null,osc=[];
+function pad(){ctx=new (window.AudioContext||window.webkitAudioContext)();const g=ctx.createGain();g.gain.value=.05;g.connect(ctx.destination);
+ [146.83,174.61,220,293.66].forEach(f=>{const o=ctx.createOscillator();o.type="triangle";o.frequency.value=f;o.connect(g);o.start();osc.push(o);});}
+function stopAll(){speechSynthesis.cancel();osc.forEach(o=>{try{o.stop()}catch(e){}});osc=[];if(ctx)ctx.close(),ctx=null;}
+$("stop").onclick=stopAll;
+$("play").onclick=()=>{stopAll();const c=cur();if(exp==="HYMNAL"||exp==="CHANT"||exp==="ORCHESTRA")pad();
+ PSALM23.forEach(line=>{const u=new SpeechSynthesisUtterance(line);u.pitch=c.voice.pitch;u.rate=c.voice.rate;speechSynthesis.speak(u);});};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("note").textContent);$("copy").textContent="Copied ✓";}
+ catch(e){$("copy").textContent=$("note").textContent;}};
+</script>
+<script defer src="../assets/counter.js"></script>
+</body></html>
