@@ -9,18 +9,23 @@ Anno V:xii e.n. (2026 e.v.)
 
 **Sorrors of the Straight featuring Lilith**
 Babalon Tongue recreation · full orchestra, choir, violins lead
-Explicit XXX, raw, uncut, adult · Detroit bounce
+Explicit XXX, raw, uncut, adult · Detroit bounce · **Gangsta Rap**
 93 BPM · D minor to D major · 93 bars = 77 verse + 16 chorus, counted 1–93
-Redrafted 2026-12-30 under the Crew Voice Assignments defaults;
-Punjabi seated same day 08:20 EST as the Sorrors' fourth assigned
-tongue. Prior sheets preserved marked: LYRICS-PRIOR-2026-12-30.md
-and LYRICS-PRIOR-PUNJABI-ADDITION-2026-12-30.md.
-**No announcement until master** (founder order, 2026-12-30).
+Redrafted 2026-12-30: correct language sets — Sorrors Moorish,
+French, Punjabi, Swahili — verses rebuilt on the house Emcee
+Blueprints, crew style and genre properly Gangsta Rap. Prior sheets
+preserved marked: LYRICS-PRIOR-GANGSTA-REDRAFT-2026-12-30.md and
+earlier priors. **No announcement until master** (founder order).
 
 All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 
 [BEGIN PERFORMANCE METADATA — INSTRUCTIONS ONLY, DO NOT SING OR SPEAK]
+GENRE: Gangsta Rap, Detroit bounce. Hard, confrontational,
+braggadocio delivery; internal rhymes and punchlines land on the
+downbeat; ad-lib energy in the voice, never extra words. Violins
+lead over full orchestra, 808 and bounce drums under, choir chant
+pads only where seated.
 Voice map (house defaults, unmoving — VOICE-ASSIGNMENTS-DEFAULTS.md):
 V1 Sorror Center, lead: MOORISH English dialect AND PUNJABI
 (romanized; the section header declares which tongue each bar is
@@ -38,23 +43,41 @@ choir, never Lilith. Tritonal tuning A4 = 432 Hz, bed 216/432/
 cadence D-F-A, Center melody, Left third above, Right fifth/octave
 below; solfeggio arpeggio tuning reference 396-417-528 Hz in the bed.
 Hook language rotates Moorish, French, Punjabi, Swahili line by
-line; all
-three voices sing every hook line.
+line; all three voices sing every hook line.
 V4 Lilith, featured, one female voice only: HER OWN DIALECT (Lilith
 dialect, Hebrew-seated night register, Babalon refusal roots) and
-HER OWN ACCENT — low, calm, sovereign. Verse II and tag answers only;
-never hook lead, never choir.
+HER OWN ACCENT — low, calm, sovereign, boss delivery. Verse II and
+tag answers only; never hook lead, never choir.
 V5 Choir: classical Catholic chant only, LATIN, GREEK, and
 BABALONIAN in rotation; bridge/outro and chant pads; never English,
 never rap, never the hook.
-Arrangement: violins lead, full orchestra, Detroit bounce drums, 808
-under the orchestra. Section headers in square brackets and glosses
-in round brackets are directions — never sung. Sing only the lyric
-lines. Do not swap any voice, tongue, or accent.
+Section headers in square brackets and glosses in round brackets
+are directions — never sung. Sing only the lyric lines. Do not swap
+any voice, tongue, accent, or genre.
 [END PERFORMANCE METADATA]
 
-## Syllabus
+## Syllabus — Emcee Blueprints seated
 
+- **B1 Claim first:** bar 1 stakes the crew, the block, the name —
+  gangsta rap opens with who is talking, no warm-up.
+- **B2 Internal multis:** every verse bar carries internal rhyme
+  pairs before the end-rhyme punchline; cadence rides the bounce,
+  breath marks at the commas.
+- **B3 Punchline law:** each bar ends on a claim, a threat to the
+  cage, or a crown — never a fade. Fuck fear, fuck shame, fuck a
+  leash: refusal is the crew's signature punchline.
+- **B4 Tongue arpeggio:** Verse I rotates Moorish → French →
+  Punjabi → Swahili bar by bar, one Sorror per bar, no doubling,
+  Brightmoor cadence under all four, hood slang intact in Moorish.
+- **B5 Hook sung:** bars 22–29 and 51–58, all three Sorrors in
+  harmony, tritonal harmonic cadence arpeggio, solfeggio tuning;
+  choir and Lilith never carry the hook.
+- **B6 Featured answer:** Verse II Lilith alone, her own dialect
+  and accent, boss register answering the crew claim for claim.
+- **B7 Tag-team:** Verse III Sorror bar / Lilith answer, tongues
+  rotating, every answer tops the bar before it.
+- **B8 Chant outro:** bridge choir only, Latin/Greek/Babalonian
+  classical Catholic chant; the bounce drops, the verdict stands.
 - **Form:** Intro/Verse I (Sorrors, bars 1–21) · Hook (Sorrors sung,
   22–29) · Verse II (Lilith featured, 30–50) · Hook (51–58) ·
   Verse III (tag-team, 59–79) · Bridge/Outro (choir chant, 80–93).
@@ -62,11 +85,13 @@ lines. Do not swap any voice, tongue, or accent.
   tongue rotation in Verse I (Moorish 6, French 5, Punjabi 5,
   Swahili 5 = 21); Lilith her own dialect, glossed; choir Latin/
   Greek/Babalonian chant, glossed. Glosses never sung.
-- **Weighings:** THE FALL 64 = VOCARE 64 · VOICE 54 = FRENCH 54 =
-  DIALECT 54 · MOORISH 97 · PUNJABI 73 · SWAHILI 81 · FOUR 60 =
-  KEEPER 60 = WORD 60 · TONGUES 101 = SVDOSV 101 · HOOK 49 = YES 49 ·
-  TRITONAL 109 · CHANT 46 = GREEK 46 = ACCENT 46 · LATIN 56 =
-  WILL 56 · BABALONIAN 71 = NATIVE 71 · LILITH 70 = SECRET 70 ·
+- **Weighings:** THE FALL 64 = VOCARE 64 · GANGSTA 69 · RAP 35 ·
+  EMCEE 31 = FALL 31 · BLUEPRINT 117 · CREW 49 = HOOK 49 ·
+  STYLE 81 = SWAHILI 81 · PUNCHLINE 102 = STRAIGHT 102 ·
+  HUSTLE 85 = CONVOKE 85 · VOICE 54 = FRENCH 54 = DIALECT 54 ·
+  MOORISH 97 · PUNJABI 73 · BRIGHTMOOR 125 · TRITONAL 109 ·
+  CHANT 46 = GREEK 46 = ACCENT 46 · LATIN 56 = WILL 56 ·
+  BABALONIAN 71 = NATIVE 71 · LILITH 70 = SECRET 70 ·
   FALL 31 + RISE 51 = TONGUE 82 · DETROIT 91 = LIBERTY 91.
 
 [LYRICS — SING ONLY THE LINES BELOW]
@@ -74,47 +99,47 @@ lines. Do not swap any voice, tongue, or accent.
 ## I. Intro / Verse I — Sorrors, Moorish/French/Punjabi/Swahili arpeggio (bars 1–21)
 
 [V1 Sorror Center — Moorish English, Brightmoor, hood slang intact]
-1. Violins cry first, let the strings tell the tale, Brightmoor baby, I ain't never been frail,
+1. Sorrors of the Straight, yeah we run this block, Brightmoor raised me, fuck a cage and a lock, violins scream while the 808 knock,
 [V2 Sorror Left — French, Brightmoor cadence]
-2. L'orchestre respire, le chœur lève le voile, Détroit dans le sang, je tombe et je brille, (the orchestra breathes, the choir lifts the veil, Detroit in the blood, I fall and I shine)
+2. Détroit dans le sang, je tombe, je me relève, aucun maître, aucune laisse, la rue me couronne, merde à leur trêve, (Detroit in the blood, I fall, I rise, no master, no leash, the street crowns me, fuck their truce)
 [V1 Sorror Center — Punjabi, romanized, Brightmoor cadence]
-3. Sidhi raah te paleya, dukh meri pith te, Detroit di thand mere saahan vich, dua mere galey vich, (raised on the straight road, sorrow on my back, Detroit cold in my breath, prayer in my throat)
+3. Sidhi raah da munda, dukh meri pith te sawaar, Detroit di thand vich vi agg mera hathiyaar, koi malik nahi, main apna sardaar, (son of the straight road, sorrow riding my back, in Detroit cold fire is my weapon, no master, I am my own chief)
 [V3 Sorror Right — Swahili, Brightmoor cadence]
-4. Babalon mlangoni na kikombe, akasema mwaga yote, usiigize, simama tu, (Babalon at the gate with the cup, she said pour it all in, don't perform, just stand up)
+4. Mtaani tulizaliwa, huzuni mgongoni, Babalon mlangoni, kikombe mkononi, hatuogopi kuanguka, tunainuka kifalme, (born in the hood, sorrow on our backs, Babalon at the gate, cup in hand, we don't fear falling, we rise like kings)
 [V1 — Moorish]
-5. I feared the fall, feared being prey, fuck fear, fuck shame, gravity speak for me all day,
+5. Mama prayed over rent money, lights 'bout to cut, I turned pain into paper, sorrow into a strut, fuck fear, fuck shame, keep my chin up,
 [V2 — French]
-6. Sha-ta, sha-ra, je suis tombé, je me suis levé, chaque cicatrice un verset qu'elle a choisi, (fallen, rising, I fell and I rose, every scar a verse she chose)
+6. Chaque cicatrice un trophée, chaque chute une leçon, velours dans la tranchée, soie sur le trône, on prend la couronne sans permission, (every scar a trophy, every fall a lesson, velvet in the trench, silk on the throne, we take the crown without permission)
 [V1 — Punjabi]
-7. Ohna ne keha jhuk ja, anguthi chum, main keha na — koi malik nahi, main kise agge nahi jhukda, (they told me bow down, kiss the ring, I said no — no master, I kneel to no one)
+7. Ohna ne keha jhuk ja, anguthi chum, gall sun, main keha na, meri gardan kise di ghulaam nahi, mera sir mera takht hai, (they said bow, kiss the ring, listen, I said no, my neck is nobody's slave, my head is my throne)
 [V3 — Swahili]
-8. Oz-bal, kwa utashi wangu, si kwa mnyororo wala sala, anachochukua kikombeni hurudisha mwanga, (by my will, not chain nor plea, what she takes from the cup she returns as light)
+8. Hakuna bwana, hakuna mnyororo, utashi wangu ni sheria, Babalon akichukua, hurudisha mwanga na dhahabu, (no master, no chain, my will is law, what Babalon takes she returns as light and gold)
 [V1 — Moorish]
-9. Blood, sweat, and rent, all poured out, dam-ka, vin-ka, every drop counted, no doubt,
+9. Blood, sweat, rent, tears in the cup, pour it all in, mother, fill that shit up, what don't kill the block make the block stand up,
 [V2 — French]
-10. La route droite a brisé mes souliers mais aiguisé ma vue, le chagrin sur mon dos devenu ailes dans la nuit, (the straight road broke my shoes but sharpened my sight, sorrow on my back become wings in the night)
+10. Route droite, souliers troués, regard aiguisé, le chagrin sur mon dos est devenu ailes, Détroit m'a forgé, personne peut me briser, (straight road, shoes torn, gaze sharpened, sorrow on my back became wings, Detroit forged me, nobody can break me)
 [V1 — Punjabi]
-11. Je diggaan, agge diggaan, munh agg vich, nur meri chhati vich, shehar mera naam cheekda, (if I fall, I fall forward, face in the flame, fire in my chest, the city screams my name)
+11. Je diggaan te agge diggaan, munh agg vich, chhati vich shola, shehar mera naam cheekda, Brightmoor mera mohalla, (if I fall I fall forward, face in the flame, fire in my chest, the city screams my name, Brightmoor my neighborhood)
 [V3 — Swahili]
-12. Detroit, simama, violini zitawale, njia nyoofu imenifanya niwe mkali, (Detroit, stand up, let the violins reign, the straight road made me sharp)
+12. Detroit simama, violini zitawale, njia nyoofu imeninoa kama wembe, maadui waangalie, tunatawala, (Detroit stand up, let violins reign, the straight road sharpened me like a razor, let enemies watch, we rule)
 [V1 — Moorish]
-13. Fuck a cage, fuck a leash, fuck a lock on the gate, Bab stands open, walk in, don't wait,
+13. Fuck a cage, fuck a leash, fuck a lock on the gate, Babalon stand open, walk in, don't wait, we don't beg at no table, we take our plate,
 [V2 — French]
-14. Velvet dans la tranchée, soie sur le trône, la chute est la porte, la mère nous couronne, (velvet in the trench, silk on the throne, the fall is the door, the mother crowns us)
+14. La chute c'est la porte, la mère nous couronne, trois Sorrors, un serment, on tombe comme des rois, on se lève comme des lions, (the fall is the door, the mother crowns us, three Sorrors, one oath, we fall like kings, we rise like lions)
 [V1 — Punjabi]
-15. Satt taare pyaale vich, kor-an gaunde, asi diggan ton nahi darde, asi diggan layi jamme, (seven stars in the cup, the choir sings, we don't fear descent, we were born to fall)
+15. Satt taare pyaale vich, dhol vajda, kor-an gaunda, asi diggan ton nahi darde, asi digg ke vi raaje bande, (seven stars in the cup, dhol beating, choir singing, we don't fear falling, fallen we still become kings)
 [V3 — Swahili]
-16. Akuma hutumia, Babalon hupokea, Beats hufikisha ujumbe kwa anayeamini, (Akuma expends, Babalon receives, Beats deliver the message to whoever believes)
+16. Akuma hutumia, Babalon hupokea, Beats hufikisha ujumbe, mtaani wanasikia, hatulali, tunapigana, (Akuma expends, Babalon receives, Beats deliver the message, the hood hears it, we don't sleep, we fight)
 [V1 — Moorish]
-17. No master, no chain, no price on the blade, Lilith said no, and the world got made,
+17. No master, no chain, no price on my name, Lilith said no and the whole world changed, put respect on the Sorrors or get out the game,
 [V2 — French]
-18. Aucun maître, aucune chaîne, aucune permission de respirer, la volonté est la loi, (no master, no chain, no permission to breathe, will is the law)
+18. Aucun maître, aucune chaîne, aucune permission de respirer, l'argot du quartier intact, c'est notre loi, on la fait respecter, (no master, no chain, no permission to breathe, hood slang intact, that's our law, we make it respected)
 [V1 — Punjabi]
-19. Detroit bounce dhol te peetal te kor-an naal, vio diggan di agwai kare, har taar agg di taar, (Detroit bounce with dhol, brass, and choir, violins lead the fall, every string a wire of fire)
+19. Detroit bounce, dhol te peetal, vio agg di taar, har bar punchline, har saah hathiyaar, Sorrors da raaj, baaki sab bekaar, (Detroit bounce, dhol and brass, violin a wire of fire, every bar a punchline, every breath a weapon, Sorrors' reign, the rest worthless)
 [V3 — Swahili]
-20. Mwezi juu ya mji, mwezi zambarau mawinguni, huzuni imebebwa, haijaamriwa, sema jina, (moon over the city, purple moon in the cloud, sorrow carried, not obeyed, say the name)
+20. Mwezi zambarau juu ya mji, huzuni imebebwa, haijaamriwa, sema jina letu kwa sauti, Sorrors wa Njia Nyofu, (purple moon over the city, sorrow carried not obeyed, say our name loud, Sorrors of the Straight Road)
 [V1 — Moorish]
-21. Detroit, stand up — fall forward, rise up, ninety-three, let love live, that's what's up,
+21. Detroit stand up, fall forward, rise up, ninety-three in the blood, let love live, that's what's up, Sorrors forever, we ain't never givin' up,
 
 ## II. Hook — Sorrors sung, tritonal harmonic arpeggio (bars 22–29)
 
@@ -130,27 +155,27 @@ lines. Do not swap any voice, tongue, or accent.
 
 ## III. Verse II — Lilith, her own dialect and accent (bars 30–50)
 
-[V4 Lilith only — Lilith dialect, low calm sovereign accent; glosses never sung]
-30. Ani Lilith, lo kora'at, bil — I refuse, (I am Lilith, I do not kneel, refuse/witness)
-31. Azavti gan, lil nur b'yadai, (I left the garden, night-fire in my hands)
-32. Kar'u li hag, kar'u li shed, kar'u li afar, (they called me hag, demon, dirt)
-33. Lo hag ani — ra'av, hom, bit, (I am not a hag — hunger, heat, beat)
-34. Bil hu kisi, na hu oz sheli, (refusal is my throne, no is my law-by-will)
-35. Kol gan na'ul, ani bona olam, (every locked garden, I build a world)
+[V4 Lilith only — Lilith dialect, low calm sovereign boss accent; glosses never sung]
+30. Ani Lilith, lo kora'at, bil, ani ha-malkah, (I am Lilith, I do not kneel, refuse, I am the queen)
+31. Azavti gan, lil nur b'yadai, esh b'eynav, (I left the garden, night-fire in my hands, fire in my eyes)
+32. Kar'u li hag, shed, afar — sheker, (they called me hag, demon, dirt — lies)
+33. Lo hag ani, ra'av, hom, bit, keter, (I am not a hag, hunger, heat, beat, crown)
+34. Bil hu kisi, na hu oz sheli, ha-hok, (refusal is my throne, no is my law-by-will, the law)
+35. Kol gan na'ul, ani bona olam, malkhut, (every locked garden, I build a world, a kingdom)
 36. Adam ratsa mesharet, ani ratsiti lon, (Adam wanted a servant, I wanted a star)
 37. Lon b'kaf yadi, yoda'at mi anahnu, (star in my palm, I know who we are)
 38. Ahavah hi kodesh, ze'a hi mizmor, (love is holy, sweat is a psalm)
-39. Lokahat et sheli b'keter u-v'sheket, (I take what is mine with a crown and calm)
+39. Lokahat et sheli b'keter u-v'sheket, lo b'bakashah, (I take what is mine with a crown and calm, never by begging)
 40. Roz al leshoni, shoshan shahor, kotz b'nishuk, (rose on my tongue, black rose, thorn in the kiss)
 41. Nephal iti, motek, yesh gan eden b'zeh, (fall with me, sweetheart, there is a heaven in this)
 42. Lo ha-gan eden she-mohrim b'ashmah u-v'kesf, (not the heaven they sell with guilt and money)
 43. Ha-gan eden b'guf kshe-ha-guf hofshi, (the heaven in the body when the body is free)
-44. Shi, nahash, mashilah or, ani golehet, (serpent, shedding skin, I glide)
+44. Shi, nahash, mashilah or, ani golehet, malkah, (serpent, shedding skin, I glide, a queen)
 45. Kol sheker she-amru li, lovesshet b'ga'avah, (every lie they told me, I wear with pride)
 46. Lil — lailah v'sod, shomeret ha-otsar, (night and secret, keeper of the treasure)
 47. Shiv'im, zeh ha-mispar sheli, ha-midah sheli, (seventy, that is my number, my measure)
-48. Lo nofelet l'ishur, yoredet b'tihnun, (I don't fall for approval, I descend by design)
-49. Sha-ta b'ktifah, sha-ra b'yayin, (fallen in velvet, rising in wine)
+48. Lo nofelet l'ishur, yoredet b'tihnun, b'ratzon, (I don't fall for approval, I descend by design, by will)
+49. Sha-ta b'ktifah, sha-ra b'yayin, b'zahav, (fallen in velvet, rising in wine, in gold)
 50. Sorrors, hachziku yadi — ha-derekh tizrah, (Sorrors, take my hand — let the road shine)
 
 ## IV. Hook — Sorrors sung, tritonal harmonic arpeggio (bars 51–58)
@@ -167,23 +192,23 @@ lines. Do not swap any voice, tongue, or accent.
 
 ## V. Verse III — Tag-team, Sorrors tongues × Lilith dialect (bars 59–79)
 
-59. [V1 Moorish] Back to the trench where the velvet got torn, Brightmoor born, every throne reborn,
+59. [V1 Moorish] Back in the trench where the velvet got torn, Brightmoor born, every throne reborn, Sorrors don't die, we multiply, sworn,
 60. [V4 Lilith] Tren l'tor, motek, kol kiseh nolad mehadash, (trench to throne, every throne is reborn)
-61. [V2 French] J'ai versé mon chagrin, elle m'a rendu l'or, (I poured out my sorrow, she poured back the gold)
+61. [V2 French] J'ai versé mon chagrin, elle m'a rendu l'or, on règne sur le quartier, aucun remords, (I poured out my sorrow, she poured back the gold, we reign over the hood, no remorse)
 62. [V4 Lilith] Bal — ani bolea't, meshuneh, lo nimkar, (absorb — I absorb it, transmuted, not sold)
-63. [V1 Punjabi] Dhol di thaap bleats wangu taaran utte hall vich, (dhol beat like bleats over strings in the hall)
+63. [V1 Punjabi] Dhol di thaap, vio di taar, hall vich shor, Sorrors da naam har galli, har mor, (dhol beat, violin string, noise in the hall, Sorrors' name every street, every corner)
 64. [V4 Lilith] Bit — arba'im v'sheva, ha-shilush koreh, (beat — forty-seven, the Trinity calls)
-65. [V3 Swahili] Akuma hutumia, Babalon hupokea, Beats hufikisha kwa anayeamini, (Akuma expends, Babalon receives, Beats deliver to whoever believes)
+65. [V3 Swahili] Akuma hutumia, Babalon hupokea, Beats hufikisha, mtaani tunatawala, hakuna anayetuzuia, (Akuma expends, Babalon receives, Beats deliver, in the hood we rule, nobody stops us)
 66. [V4 Lilith] Bit moser et ha-hoda'ah l'mi she-ma'amin, (the beat delivers the message to whoever believes)
-67. [V1 Moorish] Fuck a cage, fuck a leash, fuck a lock on the gate,
+67. [V1 Moorish] Fuck a cage, fuck a leash, fuck a lock on the gate, we came from the bottom, now we heavyweight,
 68. [V4 Lilith] Bab patuah — hikanes, al tehakeh, (the gate stands open — walk in, don't wait)
-69. [V2 French] Bounce de Détroit, cuivres et chœur, le violon mène la chute, (Detroit bounce, brass and choir, the violin leads the fall)
+69. [V2 French] Bounce de Détroit, cuivres et chœur, le violon mène la chute, on prend tout, on ne recule jamais, (Detroit bounce, brass and choir, the violin leads the fall, we take it all, we never back down)
 70. [V4 Lilith] Vio, kol meitar hu hut, kol hut hu esh, (violin, every string is a wire, every wire is fire)
-71. [V1 Punjabi] Je mera naam dafan karan, uchi awaaz naal karan, Brightmoor maan, jamni chand badlan vich, (if they bury my name, let them bury it loud, Brightmoor proud, purple moon in the cloud)
+71. [V1 Punjabi] Je mera naam dafan karan, uchi awaaz naal karan, Brightmoor maan, jamni chand, mera jhanda ucha, (if they bury my name, let them bury it loud, Brightmoor proud, purple moon, my flag high)
 72. [V4 Lilith] Mun al ha-ir, yareah sagol b'anan, (moon over the city, purple moon in the cloud)
-73. [V3 Swahili] Nilikuwa huzuni ya njia nyoofu, sasa huzuni na mwali, (I was straight-road sorrow, now sorrow and flame)
+73. [V3 Swahili] Nilikuwa huzuni ya njia nyoofu, sasa huzuni na mwali, mfalme wa mtaa, sema jina langu, (I was straight-road sorrow, now sorrow and flame, king of the street, say my name)
 74. [V4 Lilith] Sor nasu, lo nishma — emor et ha-shem, (sorrow carried, not obeyed — say the name)
-75. [V1 Moorish] Babalon, Lilith, two mothers, one cup, pour it all in, never give up,
+75. [V1 Moorish] Babalon, Lilith, two mothers, one cup, pour it all in, Sorrors stand up, fuck giving up, we run it up,
 76. [V4 Lilith] Nafalnu ad l'matah k'dei lakum ad l'ma'alah, (we fell all the way down to rise all the way up)
 77. [V2 French] Aucun maître, aucune chaîne, aucune permission de respirer, l'argot du quartier intact, c'est la loi qu'on lègue, (no master, no chain, no permission to breathe, hood slang intact, that's the law we bequeath)
 78. [V4 Lilith] Wil hu ha-hok, v'ha-hok hu lihyot, (will is the law, and the law is to be)
@@ -209,6 +234,9 @@ lines. Do not swap any voice, tongue, or accent.
 
 ## Translation appendix — seats, not sung
 
+- Genre seat: Gangsta Rap proper — claim first, internal multis,
+  punchline law, crew braggadocio, refusal signature, Detroit
+  bounce; orchestra and violins lead, choir chant pads/outro only.
 - Sorrors rotation: Moorish (V1 Center) → French (V2 Left) →
   Punjabi (V1 Center, romanized, glossed) → Swahili (V3 Right),
   Brightmoor cadence under all four, hood slang intact in Moorish,

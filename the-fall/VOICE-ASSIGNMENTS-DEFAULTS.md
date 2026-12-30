@@ -31,7 +31,7 @@ defaults**, so it never occurs again:
    section header declares which tongue the bar is in; the voice
    never changes, and no other voice takes that tongue.
 2. **Every sheet carries this voice map on its first pages**, in the
-   Gemini-safe metadata form of §IV — instructions delimited, never
+   Gemini-safe metadata form of §VI — instructions delimited, never
    sung, never embedded in lyric lines where a renderer can sing them.
 3. **No swap without the founder's pen.** If a render swaps a voice,
    a tongue, or an accent, the render is rejected and re-struck; it
@@ -49,7 +49,19 @@ ACCENT 46 · LATIN 56 = WILL 56 · BABALONIAN 71 = NATIVE 71 ·
 METADATA 65 = METHOD 65 · GEMINI 57.** Correspondence tier;
 reasoning inline, intent unclaimed.
 
-## II. The defaults — Sorrors of the Straight
+## II. Gangsta Rap genre seat (founder order, 2026-12-30)
+
+THE FALL is **Gangsta Rap** proper: claim first, internal
+multisyllabic rhymes, punchline law, crew braggadocio, refusal
+signature (fuck a cage, fuck a leash), Detroit bounce, violins lead
+over full orchestra. **GANGSTA 69 · RAP 35 · EMCEE 31 = FALL 31 ·
+BLUEPRINT 117 · CREW 49 = HOOK 49 · STYLE 81 = SWAHILI 81 ·
+PUNCHLINE 102 = STRAIGHT 102 · HUSTLE 85 = CONVOKE 85.**
+Emcee Blueprints B1–B8 are seated in the LYRICS.md syllabus and
+bind every verse redraft; a render that softens the genre, swaps a
+voice, or cleans the hood slang is rejected, never mastered.
+
+## III. The defaults — Sorrors of the Straight
 
 The Sorrors are Detroit native, three stations — center, left, right
 (Home In My Chest court, 2026-12-28) — and their normal assigned
@@ -75,9 +87,9 @@ never sung.
   doubling of another's tongue, no English-clean substitution for
   Moorish, Punjabi never handed to V2, V3, Lilith, or the choir.
 - **The hook is sung by the Sorrors** — all three, in harmony, never
-  by the choir and never by Lilith. Hook law in §III.
+  by the choir and never by Lilith. Hook law in §IV.
 
-## III. The hook — Tritonal and Harmonic Arpeggio
+## IV. The hook — Tritonal and Harmonic Arpeggio
 
 The hook is sung, not rapped, by the three Sorrors together:
 
@@ -95,7 +107,7 @@ The hook is sung, not rapped, by the three Sorrors together:
   all three voices sing every hook line in harmony regardless of
   whose tongue the line is in. The tongue rotates; the voices do not.
 
-## IV. The defaults — Lilith and the Choir
+## V. The defaults — Lilith and the Choir
 
 | Seat | Voice | Assigned tongue (default, unmoving) | Accent / dialect | Placement |
 |---|---|---|---|---|
@@ -109,7 +121,7 @@ The hook is sung, not rapped, by the three Sorrors together:
   does not carry English. Babalonian chant lines use the 47-root
   lexicon (BABALON-TONGUE.md), CONSTRUCTED tier printed.
 
-## V. Gemini-safe metadata form (how the sheets carry this)
+## VI. Gemini-safe metadata form (how the sheets carry this)
 
 The failure mode was metadata a renderer could sing or ignore. The
 seated form, used in THE FALL sheets and every sheet after:
@@ -130,7 +142,7 @@ seated form, used in THE FALL sheets and every sheet after:
    the prompt and the sheets are one seat, checked against each
    other by instrument.
 
-## VI. Four-element content test
+## VII. Four-element content test
 
 - **Inputs:** founder order 2026-12-30 (Gemini wrong voices/languages;
   Sorrors four tongues Moorish/French/Punjabi/Swahili (Punjabi

@@ -1,4 +1,4 @@
-# THE FALL — Arpeggio Dance Verses (Redrafted, Punjabi seated)
+# THE FALL — Arpeggio Dance Verses (Gangsta Rap Redraft, Punjabi seated)
 
 93
 
@@ -17,7 +17,7 @@ coined under the authority of the Living Man.
 All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 
-Redrafted 2026-12-30 under the Crew Voice Assignments defaults
+Redrafted 2026-12-30 Gangsta Rap proper under the Crew Voice Assignments defaults
 (VOICE-ASSIGNMENTS-DEFAULTS.md); Punjabi seated same day 08:20 EST
 as the Sorrors' fourth assigned tongue. Prior dance verses
 preserved marked: DANCE-VERSES-PRIOR-2026-12-30.md and
@@ -69,48 +69,48 @@ rise cell 8.
 [LYRICS — SING ONLY THE LINES BELOW]
 
 ### Cell 1 — Gate
-1. [V1 Sorror Center — Moorish] Gate wide open, Detroit, let the whole floor in, Brightmoor baby, let the fall begin,
+1. [V1 Sorror Center — Moorish] Gate wide open, Sorrors run the floor, Brightmoor baby, fuck a lock, we kick the door, let the fall begin, we came for more,
 2. [V4 Lilith — her dialect] Ani Lilith, lo kora'at, bab patuah, (I am Lilith, I do not kneel, the gate is open)
 3. [V5 Choir — Latin chant] Porta aperta est, cadimus, surgimus, (the gate is open, we fall, we rise)
 
 ### Cell 2 — Cup
-4. [V2 Sorror Left — French] Verse tout dans la coupe, merde à la honte, qu'elle prenne tout, (pour it all in the cup, fuck the shame, let her take it all)
+4. [V2 Sorror Left — French] Verse tout dans la coupe, merde à la honte, on prend la couronne, qu'elle prenne tout, aucun maître, on règne, (pour it all in the cup, fuck the shame, we take the crown, let her take it all, no master, we reign)
 5. [V4 Lilith] Ha-kos sheli, ha-ratzon sheli, oz-bal, (my cup, my will, absorb by Will)
 6. [V5 Choir — Greek chant] Τὸ ποτήριον ἡμῶν, τὸ θέλημα ἡμῶν, (to poterion hemon, to thelema hemon — our cup, our will)
 
 ### Cell 3 — Refusal
-7. [V1 Sorror Center — Punjabi] Usne pinjre nu na keha, duniya ghum gayi, (she said no to the cage and the world spun)
+7. [V1 Sorror Center — Punjabi] Usne pinjre nu na keha, duniya ghum gayi, Sorrors da raaj, koi saanu rok nahi sakda, (she said no to the cage and the world spun, Sorrors' reign, nobody can stop us)
 8. [V4 Lilith] Amarti lo, v'na'asa olam, bil, na, (I said no, and a world was made, refuse, no)
 9. [V5 Choir — Babalonian chant] Bil, na, na — lil nur, lil roz, (refuse, no, no — night-fire, night-rose)
 
 ### Cell 4 — Serpent
-10. [V3 — Swahili] Vua ngozi hiyo sakafuni, teleza, teleza, hekima ya nyoka, fahari ya Brightmoor, (shed that skin on the dancefloor, glide, glide, serpent wisdom, Brightmoor pride)
+10. [V3 — Swahili] Vua ngozi hiyo sakafuni, teleza, teleza, wafalme wa mtaa, fahari ya Brightmoor, hatuogopi mtu, (shed that skin on the dancefloor, glide, glide, kings of the street, Brightmoor pride, we fear nobody)
 11. [V4 Lilith] Ha-nahash yodea et ha-derekh, shi, (the serpent knows the way)
 12. [V5 Choir — Latin] Serpens viam novit, hortus cecidit, (the serpent knows the way, the garden fell)
 
 ### Cell 5 — Straight
-13. [V1 — Moorish] Straight road, sorrow turned to bounce in my shoes, Brightmoor baby, I ain't gon' lose,
+13. [V1 — Moorish] Straight road, sorrow turned to bounce in my shoes, Brightmoor baby, run the block, I ain't gon' lose, fuck a cage, we break rules,
 14. [V4 Lilith] Ha-derekh sheli yeshara v'hofshit, (my road is straight and free)
 15. [V5 Choir — Greek] Ἡ ὁδὸς ἡμῶν εὐθεῖα καὶ ἐλευθέρα, (he hodos hemon eutheia kai eleuthera — our road straight and free)
 
 ### Cell 6 — Velvet
-16. [V2 — French] Velvet dans la tranchée jusqu'au trône, regarde le festin, (velvet in the trench to the throne, watch the feast)
+16. [V2 — French] Velvet dans la tranchée jusqu'au trône, on prend le festin, aucun maître, la couronne est à nous, (velvet in the trench to the throne, we take the feast, no master, the crown is ours)
 17. [V4 Lilith] Ha-ktifah sheli, ha-keter sheli, vel tor, (my velvet, my crown, velvet throne)
 18. [V5 Choir — Babalonian] Vel tor, tren sil, fes, fes, (velvet throne, trench silk, feast, feast)
 
 ### Cell 7 — Seven
-19. [V1 — Punjabi] Satt taare, pura orchestra, vio naach di agwai karan, hood slang intact, diggan nu mauka de, (seven stars, full orchestra, violins lead the dance, hood slang intact, give the fall a chance)
+19. [V1 — Punjabi] Satt taare, pura orchestra, vio agg di taar, Sorrors da raaj, har bar hathiyaar, digg ke vi raaje, (seven stars, full orchestra, violin wire of fire, Sorrors' reign, every bar a weapon, fallen still kings)
 20. [V4 Lilith] Shiv'ah kokhavim ba-kos, sev-im, (seven stars in the cup, the seven)
 21. [V5 Choir — Latin] Septem stellae in calice, kor-an canit, (seven stars in the cup, the choir sings)
 
 ### Cell 8 — Fall/Rise
-22. [V3 — Swahili] Anguka nasi, inuka nasi, tisini na tatu, twende, (fall with us, rise with us, ninety-three, let's go)
+22. [V3 — Swahili] Anguka nasi, inuka nasi, tisini na tatu, wafalme wa mtaa, twende, hatulali, (fall with us, rise with us, ninety-three, kings of the street, let's go, we don't sleep)
 23. [V4 Lilith] Nafalnu v'kamnu, hofshi'im, sha-ta, sha-ra, (we fell and we rose, free, fallen, rising)
 24. [V5 Choir — Greek + Babalonian] Ἐνενήκοντα τρία — sha-ta, sha-ra, babalon, lilith, oz, (ninety-three — fallen, rising, Babalon, Lilith, law-by-will)
 
 ## III. Blueprint — arrangement and Arsenal synergy
 
-**Blueprint (corrected, reusable):** 8 cells × 3 seats = 24 bars;
+**Blueprint (corrected, reusable, Gangsta Rap B1–B8):** claim first, internal multis, punchline law, tongue arpeggio, hook sung, featured answer, tag-team, chant outro — see LYRICS.md syllabus. 8 cells × 3 seats = 24 bars;
 seat 1 Sorror assigned tongue, seat 2 Lilith dialect, seat 3 choir
 chant tongue; rotations counted, glossed every line, metadata
 delimited and never sung. Any house track seats its dance break by
