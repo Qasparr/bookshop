@@ -10,7 +10,7 @@ bounce, 93 BPM, D minor to D major, SYMPHONY ORCHESTRA and CHOIR,
 VIOLINS LEAD, GRAND PIANO SUPPORTS, HIHATS, KICK, TOMS, CYMBALS
 seated by name, 808 under the kick. Tritonal tuning A4=432 Hz.
 Render target: 93 bars exactly (4:00 at 93 BPM); master encode
-22-bit pre-encode, MP3 joint stereo QVBR 320k ceiling, full
+32-bit 48 kHz pre-encode, MP3 joint stereo QVBR 320k ceiling, full
 ID3v2.4 with embedded lyrics/Syllabus/Full Sheets — encode and
 tags are house-side after the render, never sung, never in the
 render input beyond this delimited metadata.

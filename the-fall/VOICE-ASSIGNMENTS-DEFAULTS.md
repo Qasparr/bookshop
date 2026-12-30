@@ -174,7 +174,7 @@ never the lead; **hihats** bounce sixteenths with open-hat answers;
 **toms** fill every section turn; **cymbals** crash hook heads and
 swell the choir bridge. Section map and reject law in LYRICS.md
 metadata and MASTER-SPEC.md. Master: **93 bars, 93 BPM, 4/4,
-4:00; 22-bit pre-encode word length** (MP3 carries no PCM bit
+4:00; 32-bit pre-encode word length** (MP3 carries no PCM bit
 depth — the honest seat, printed, never rescued); **MP3 joint
 stereo, QVBR quality 0, 320 kbps ceiling, 48 kHz; full ID3v2.4
 tags** with USLT embedded lyrics carrying Syllabus and Full

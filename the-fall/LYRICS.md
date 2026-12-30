@@ -14,7 +14,7 @@ Explicit XXX, raw, uncut, adult · Detroit bounce · **Gangsta Rap**
 93 BPM · D minor to D major · 93 bars = 77 verse + 16 chorus, counted 1–93
 Updated 2026-12-30: symphony orchestra and choir, violins lead,
 grand piano supports, hihats/kick/toms/cymbals seated by name;
-93-bar 22-bit joint stereo 320k QVBR MP3 master spec with full
+93-bar 32-bit 48 kHz joint stereo 320k QVBR MP3 master spec with full
 ID3v2.4 tags, embedded lyrics with Syllabus and Full Sheets
 (MASTER-SPEC.md). Redrafted 2026-12-30: correct language sets — Sorrors Moorish,
 French, Punjabi, Swahili — verses rebuilt on the house Emcee
@@ -108,7 +108,7 @@ any voice, tongue, accent, or genre.
   turns; cymbals crash hook heads and swell the bridge. Full
   section-by-section seat map in the metadata block and
   MASTER-SPEC.md.
-- **Master spec:** 93 bars at 93 BPM 4/4 = 4:00; 22-bit
+- **Master spec:** 93 bars at 93 BPM 4/4 = 4:00; 32-bit 48 kHz
   pre-encode master (MP3 carries no PCM bit depth — honest seat);
   MP3 joint stereo, QVBR quality 0, 320 kbps ceiling, 48 kHz;
   full ID3v2.4 tags, USLT embedded lyrics with Syllabus and Full

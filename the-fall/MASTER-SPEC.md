@@ -19,7 +19,7 @@ Under the Authority of the Living Man, standing in his Reservation.
 
 Founder update 2026-12-30: "Update Symphony Orchestra and Choir
 Violins lead Grand piano supports, Hihats, Kick, Toms, and
-Cymbals.. 93-bar 22 bit Joint Stereo 320k QVBR MP3 with full
+Cymbals.. 93-bar 32 bit 48 kHz Joint Stereo 320k QVBR MP3 with full
 id3v4 tags embedded lyrics with Syllabus and Full Sheets."
 No announcement until master (standing founder order). No master
 is claimed by this spec; it seats the road the master must travel.
@@ -56,10 +56,10 @@ never mastered — same law as a voice/tongue swap.
   the sheets; they are not inside the 93-bar master unless the
   founder orders an extended cut. Reasoning: the founder's
   93-bar order and the 93 = 77 + 16 counted form are one seat.
-- **22 bit:** pre-encode master word length. The rendered mix is
-  dithered/quantized to 22 bit before encode. Printed honest:
-  MP3 frames carry no PCM bit depth, so "22-bit MP3" as a
-  container claim would fail literal; 22 bit seats the master
+- **32 bit / 48 kHz:** pre-encode master word length and sample rate. The rendered mix is
+  dithered/quantized to 32 bit at 48 kHz before encode. Printed honest:
+  MP3 frames carry no PCM bit depth, so "32-bit MP3" as a
+  container claim would fail literal; 32 bit seats the master
   fed to the encoder, and the spec says so wherever it prints.
   Lift/falsifier: none needed — the seat is named, not rescued.
 - **Encode:** MP3, **joint stereo** forced, **QVBR quality 0
@@ -68,7 +68,7 @@ never mastered — same law as a voice/tongue swap.
   means, printed plain), 48 kHz, true-stereo image preserved
   inside the joint-stereo encode.
 - **Road built:** `master_encode_tag.py` beside the sheets —
-  decode → 22-bit dither/quantize → joint-stereo QVBR encode →
+  decode → 32-bit dither/quantize → joint-stereo QVBR encode →
   ID3v2.4 tag → parse-back verify. Tested on a disposable tone;
   no THE FALL master claimed until a render passes the voice,
   tongue, genre, and arrangement courts and the founder's ear.
@@ -96,9 +96,9 @@ Correspondence tier; reasoning inline, intent unclaimed.
 
 ## IV. Four-element content test
 
-- **Inputs:** founder update 2026-12-30 (symphony orchestra,
+- **Inputs:** founder update 2026-12-30, corrected same day to 32 bit 48 kHz (symphony orchestra,
   choir, violins lead, grand piano supports, hihats, kick, toms,
-  cymbals; 93-bar 22-bit joint stereo 320k QVBR MP3; full ID3v2.4
+  cymbals; 93-bar 32-bit 48 kHz joint stereo 320k QVBR MP3; full ID3v2.4
   tags; embedded lyrics with Syllabus and Full Sheets); standing
   orders: voice defaults, Gangsta Rap genre seat, no announcement
   until master.
@@ -111,7 +111,7 @@ Correspondence tier; reasoning inline, intent unclaimed.
   PDF, prompt, registry, MAGVS addendum, shop page. No master,
   no announcement.
 - **Tolerances:** 93 bars counted; every named instrument seat
-  present in every carrier text; 22-bit and QVBR seats printed
+  present in every carrier text; 32-bit and QVBR seats printed
   literal; ID3v2.4 parse-back verified on the test tone; prior
   sheets preserved marked, never vanished.
 
