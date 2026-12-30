@@ -1,11 +1,13 @@
 # VELVET THRONE — LYRICS
 
+**Artist: D-BLOK featuring D²** — D² is the featured artist on D-BLOK's track (founder correction 2026-12-30; the desk missed the feature in the first seating, marked here, never vanished).
+
 **Founder / Flagpole:** Johnathan 'Qasparr' Monroe — 2026-12-29
 **Status: NOT announced, NOT posted. Sheets/lyrics slice only.**
 **Source of words:** founder voice-note **auto-transcript fragment, garble present**, supplied 2026-12-29. The full transcript was **not in this desk's hand** for this build, and no local whisper (whisper / whisper-cpp / faster-whisper) is installed on this host, so **no fresh transcription was made and no line was invented to fill the gap**. What is seated below is exactly the supplied fragment — 8 lines — plus a register of verse topics named in the commission, marked NOT-SEATED. This file is a **transcription, never a fabricated sheet**.
 **Seating:** every line below is **auto-transcript text, NOT-SEATED as the authored lyric** until the founder's ear/pen seats it. Lines marked **[AUTO-TRANSCRIPT UNSEATED]** are visibly garbled or implausible as heard by the machine; the mark is a flag for the founder's correction, never a desk rewrite.
 **Segmentation:** line breaks follow the supplied fragment's own slashes. A transcript line is **not** asserted to be one musical bar (see §II — tempo's metrical level is ambiguous in measurement, so bar count is NOT-SEATED; line count is counted and asserted).
-**Performer credit:** NOT-SEATED in the supplied fragment; no voice is named here by guess. ("D-square" in line 1 is transcript text, not a seated credit.)
+**Performer credit:** **D-BLOK featuring D²** (founder correction 2026-12-30). "D-square" in line 1 is the auto-transcript's hearing of the D² feature call.
 
 All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
@@ -119,7 +121,7 @@ The commission names the verses' matter; the words themselves are **not in hand*
 
 Reasoning for every flag, printed so the founder's pen can seat or strike each one. No desk correction is substituted in §IV; likely hearings are named here only as questions for his ear, never as lyric.
 
-- **Line 1:** "Yeah D-square..." — trailing fragment; a name, a shout, or a mishearing. NOT-SEATED; no performer credit seated by it.
+- **Line 1:** "Yeah D-square..." — the D² feature call, seated by founder correction 2026-12-30: D² features on D-BLOK's track. Exact sung wording beyond the call remains auto-transcript.
 - **Line 4:** "Purple head play corset watch me make a move" — noun seats implausible as heard ("purple head", "play corset"); rhyme seat (move/groove) survives into line 5. True words NOT-SEATED.
 - **Line 5:** "On the court at 3-28-4 keepin it groove" — number string "3-28-4" is machine dress for something sung (a code, a date, a count?); "keepin it groove" syntax broken. NOT-SEATED.
 - **Line 6:** "Crown in my head like that image in 3-3-18 GT2" — "3-3-18 GT2" plainly machine garble; the crown/image seat reads as sense, the tail does not. NOT-SEATED.
