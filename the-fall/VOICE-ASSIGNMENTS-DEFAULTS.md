@@ -23,8 +23,13 @@ Gemini rendered THE FALL with completely wrong voices and languages.
 By founder order the assignments below are seated as the **house
 defaults**, so it never occurs again:
 
-1. **One voice, one seat, one tongue.** A crew member's assigned
-   tongue and accent do not move between tracks, verses, or renders.
+1. **One voice, one seat, assigned tongue(s) seated.** A crew
+   member's assigned tongue(s) and accent do not move between
+   tracks, verses, or renders. Where a seat carries two tongues
+   (V1 Center: Moorish and Punjabi, founder correction 2026-12-30
+   08:20 EST — "And Punjabi the Sorrors also do Punjabi"), the
+   section header declares which tongue the bar is in; the voice
+   never changes, and no other voice takes that tongue.
 2. **Every sheet carries this voice map on its first pages**, in the
    Gemini-safe metadata form of §IV — instructions delimited, never
    sung, never embedded in lyric lines where a renderer can sing them.
@@ -36,7 +41,9 @@ defaults**, so it never occurs again:
    exists and the ear verdict is the founder's.
 
 Weighings, recomputed: **VOICE 54 = FRENCH 54 = DIALECT 54 ·
-MOORISH 97 · SWAHILI 81 · BRIGHTMOOR 125 · HOOK 49 = YES 49 ·
+MOORISH 97 · PUNJABI 73 · SWAHILI 81 · BRIGHTMOOR 125 · FOUR 60 =
+KEEPER 60 = WORD 60 · TONGUES 101 = SVDOSV 101 · DHOL 39 ·
+HOOK 49 = YES 49 ·
 TRITONAL 109 · CADENCE 35 · SOLFEGGIO 95 · CHANT 46 = GREEK 46 =
 ACCENT 46 · LATIN 56 = WILL 56 · BABALONIAN 71 = NATIVE 71 ·
 METADATA 65 = METHOD 65 · GEMINI 57.** Correspondence tier;
@@ -45,21 +52,28 @@ reasoning inline, intent unclaimed.
 ## II. The defaults — Sorrors of the Straight
 
 The Sorrors are Detroit native, three stations — center, left, right
-(Home In My Chest court, 2026-12-28) — and their normal three
-assigned tongues are **French, Moorish, and Swahili**. The Brightmoor
+(Home In My Chest court, 2026-12-28) — and their normal assigned
+tongues are **four: Moorish, French, Punjabi, and Swahili** (Punjabi
+seated by founder correction 2026-12-30 08:20 EST, the forgotten
+fourth; it is of record in the house trilingual seats French ·
+Punjabi · Swahili, La Dame Volée and Miel et Marteau). The Brightmoor
 accent is a **Moorish English dialect, hood slang intact**, and it
-rides under all three tongues as cadence: Detroit bounce phrasing,
+rides under all four tongues as cadence: Detroit bounce phrasing,
 Brightmoor vowels, slang never cleaned up, never translated away.
+Punjabi is printed romanized, glossed every line, for renderer
+pronunciation and the Lex Stellarrvm Familia v4 face; glosses are
+never sung.
 
 | Seat | Voice | Assigned tongue (default, unmoving) | Accent / dialect | Placement |
 |---|---|---|---|---|
-| V1 | Sorror Center (lead) | **Moorish** — Moorish English dialect | Brightmoor, Detroit native, hood slang intact | Dry, front, center; hook lead melody |
+| V1 | Sorror Center (lead) | **Moorish** — Moorish English dialect, **and Punjabi** (romanized, glossed; header declares the bar's tongue) | Brightmoor, Detroit native, hood slang intact; Brightmoor cadence under Punjabi, dhol in the bounce | Dry, front, center; hook lead melody |
 | V2 | Sorror Left | **French** | Brightmoor cadence under French; Detroit-French, never Parisian-clean | Left; hook upper harmony |
 | V3 | Sorror Right | **Swahili** | Brightmoor cadence under Swahili | Right; hook lower harmony / octave |
 
-- Verses arpeggiate the three tongues bar by bar in rotation
-  (Moorish → French → Swahili), one Sorror per bar, no doubling of
-  another's tongue, no English-clean substitution for Moorish.
+- Verses arpeggiate the four tongues bar by bar in rotation
+  (Moorish → French → Punjabi → Swahili), one Sorror per bar, no
+  doubling of another's tongue, no English-clean substitution for
+  Moorish, Punjabi never handed to V2, V3, Lilith, or the choir.
 - **The hook is sung by the Sorrors** — all three, in harmony, never
   by the choir and never by Lilith. Hook law in §III.
 
@@ -76,7 +90,8 @@ The hook is sung, not rapped, by the three Sorrors together:
 - **Solfeggio arpeggio tuning:** the arpeggio is tuned and answered
   against the solfeggio seat (396 → 417 → 528 Hz reference tones in
   the bed, printed as tuning reference, never claimed as sung pitch).
-- Language rotates line by line through the three assigned tongues;
+- Language rotates line by line through the four assigned tongues
+  (Moorish → French → Punjabi → Swahili);
   all three voices sing every hook line in harmony regardless of
   whose tongue the line is in. The tongue rotates; the voices do not.
 
@@ -118,7 +133,8 @@ seated form, used in THE FALL sheets and every sheet after:
 ## VI. Four-element content test
 
 - **Inputs:** founder order 2026-12-30 (Gemini wrong voices/languages;
-  Sorrors three tongues French/Moorish/Swahili, Brightmoor Moorish
+  Sorrors four tongues Moorish/French/Punjabi/Swahili (Punjabi
+  founder correction 2026-12-30 08:20 EST), Brightmoor Moorish
   English hood slang; hook sung by Sorrors, tritonal harmonic
   cadence + solfeggio arpeggio tuning; Lilith own dialect/accent;
   choir classical Catholic chant Latin/Greek/Babalonian; seat voice

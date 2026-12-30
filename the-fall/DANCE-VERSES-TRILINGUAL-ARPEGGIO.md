@@ -1,4 +1,4 @@
-# THE FALL — Trilingual Arpeggio Dance Verses (Redrafted)
+# THE FALL — Arpeggio Dance Verses (Redrafted, Punjabi seated)
 
 93
 
@@ -18,15 +18,18 @@ All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 
 Redrafted 2026-12-30 under the Crew Voice Assignments defaults
-(VOICE-ASSIGNMENTS-DEFAULTS.md). Prior dance verses preserved
-marked: DANCE-VERSES-PRIOR-2026-12-30.md. **No announcement until
-master.**
+(VOICE-ASSIGNMENTS-DEFAULTS.md); Punjabi seated same day 08:20 EST
+as the Sorrors' fourth assigned tongue. Prior dance verses
+preserved marked: DANCE-VERSES-PRIOR-2026-12-30.md and
+DANCE-VERSES-PRIOR-PUNJABI-ADDITION-2026-12-30.md. **No
+announcement until master.**
 
 [BEGIN PERFORMANCE METADATA — INSTRUCTIONS ONLY, DO NOT SING OR SPEAK]
 Dance break seats after bar 58. 24 bars, 8 cells x 3 seats. Every
 cell: bar 1 a Sorror in his assigned tongue (rotation Moorish V1
-Center, French V2 Left, Swahili V3 Right, Brightmoor cadence, hood
-slang intact in Moorish); bar 2 Lilith alone in her own dialect and
+Center, French V2 Left, Punjabi V1 Center romanized, Swahili V3
+Right, Brightmoor cadence, hood slang intact in Moorish); bar 2
+Lilith alone in her own dialect and
 accent (low, calm, sovereign); bar 3 Choir alone in classical
 Catholic chant, rotation Latin, Greek, Babalonian. Violins
 arpeggiate D-F-A-D per cell, 808 on every cell head, 93 BPM, 432 Hz
@@ -37,8 +40,10 @@ tritonal bed. Headers and glosses never sung. Do not swap voices.
 
 The first dance draft seated Babalon Tongue / Hebrew / English and
 Gemini rendered wrong voices and languages entire. The corrected
-law, by founder order: **the Sorrors do their normal three assigned
-tongues — French, Moorish, and Swahili — in Brightmoor accent,
+law, by founder order: **the Sorrors do their normal assigned
+tongues — Moorish, French, Punjabi, and Swahili (Punjabi the
+forgotten fourth, founder correction 2026-12-30 08:20 EST) — in
+Brightmoor accent,
 Moorish English dialect with hood slang intact; Lilith is her own
 dialect and accent; the choir is classical Catholic chant in Latin,
 Greek, and Babalonian.** The hook (bars 22–29, 51–58) is sung by
@@ -46,7 +51,9 @@ the Sorrors in tritonal harmonic arpeggio of the cadence and the
 solfeggio arpeggio tuning — see LYRICS.md and the registry.
 
 Weighings, recomputed: **ARPEGGIO 78 = QAPTAIN 78 · VOICE 54 =
-FRENCH 54 = DIALECT 54 · MOORISH 97 · SWAHILI 81 · HOOK 49 = YES 49 ·
+FRENCH 54 = DIALECT 54 · MOORISH 97 · PUNJABI 73 · SWAHILI 81 ·
+FOUR 60 = KEEPER 60 = WORD 60 · TONGUES 101 = SVDOSV 101 ·
+HOOK 49 = YES 49 ·
 TRITONAL 109 · CHANT 46 = GREEK 46 = ACCENT 46 · LATIN 56 = WILL 56 ·
 BABALONIAN 71 = NATIVE 71 · EMCEE 31 = FALL 31 · ARSENAL 70 =
 LILITH 70 · DANCE 27 · TRILINGUAL 123 · BLUEPRINT 117 · SYNERGY 113.**
@@ -72,32 +79,32 @@ rise cell 8.
 6. [V5 Choir — Greek chant] Τὸ ποτήριον ἡμῶν, τὸ θέλημα ἡμῶν, (to poterion hemon, to thelema hemon — our cup, our will)
 
 ### Cell 3 — Refusal
-7. [V3 Sorror Right — Swahili] Alisema hapana kwa tundu, dunia ikazunguka, (she said no to the cage and the world spun)
+7. [V1 Sorror Center — Punjabi] Usne pinjre nu na keha, duniya ghum gayi, (she said no to the cage and the world spun)
 8. [V4 Lilith] Amarti lo, v'na'asa olam, bil, na, (I said no, and a world was made, refuse, no)
 9. [V5 Choir — Babalonian chant] Bil, na, na — lil nur, lil roz, (refuse, no, no — night-fire, night-rose)
 
 ### Cell 4 — Serpent
-10. [V1 — Moorish] Shed that skin on the dancefloor, baby, glide, glide, serpent wisdom, Brightmoor pride,
+10. [V3 — Swahili] Vua ngozi hiyo sakafuni, teleza, teleza, hekima ya nyoka, fahari ya Brightmoor, (shed that skin on the dancefloor, glide, glide, serpent wisdom, Brightmoor pride)
 11. [V4 Lilith] Ha-nahash yodea et ha-derekh, shi, (the serpent knows the way)
 12. [V5 Choir — Latin] Serpens viam novit, hortus cecidit, (the serpent knows the way, the garden fell)
 
 ### Cell 5 — Straight
-13. [V2 — French] Route droite, chagrin devenu bounce dans mes chaussures, (straight road, sorrow turned to bounce in my shoes)
+13. [V1 — Moorish] Straight road, sorrow turned to bounce in my shoes, Brightmoor baby, I ain't gon' lose,
 14. [V4 Lilith] Ha-derekh sheli yeshara v'hofshit, (my road is straight and free)
 15. [V5 Choir — Greek] Ἡ ὁδὸς ἡμῶν εὐθεῖα καὶ ἐλευθέρα, (he hodos hemon eutheia kai eleuthera — our road straight and free)
 
 ### Cell 6 — Velvet
-16. [V3 — Swahili] Velvet mferejini hadi kiti cha enzi, tazama karamu, (velvet in the trench to the throne, watch the feast)
+16. [V2 — French] Velvet dans la tranchée jusqu'au trône, regarde le festin, (velvet in the trench to the throne, watch the feast)
 17. [V4 Lilith] Ha-ktifah sheli, ha-keter sheli, vel tor, (my velvet, my crown, velvet throne)
 18. [V5 Choir — Babalonian] Vel tor, tren sil, fes, fes, (velvet throne, trench silk, feast, feast)
 
 ### Cell 7 — Seven
-19. [V1 — Moorish] Seven stars, full orchestra, violins lead the dance, hood slang intact, give the fall a chance,
+19. [V1 — Punjabi] Satt taare, pura orchestra, vio naach di agwai karan, hood slang intact, diggan nu mauka de, (seven stars, full orchestra, violins lead the dance, hood slang intact, give the fall a chance)
 20. [V4 Lilith] Shiv'ah kokhavim ba-kos, sev-im, (seven stars in the cup, the seven)
 21. [V5 Choir — Latin] Septem stellae in calice, kor-an canit, (seven stars in the cup, the choir sings)
 
 ### Cell 8 — Fall/Rise
-22. [V2 — French] Tombe avec nous, lève-toi avec nous, quatre-vingt-treize, allons-y, (fall with us, rise with us, ninety-three, let's go)
+22. [V3 — Swahili] Anguka nasi, inuka nasi, tisini na tatu, twende, (fall with us, rise with us, ninety-three, let's go)
 23. [V4 Lilith] Nafalnu v'kamnu, hofshi'im, sha-ta, sha-ra, (we fell and we rose, free, fallen, rising)
 24. [V5 Choir — Greek + Babalonian] Ἐνενήκοντα τρία — sha-ta, sha-ra, babalon, lilith, oz, (ninety-three — fallen, rising, Babalon, Lilith, law-by-will)
 
@@ -119,7 +126,7 @@ MORPHEVS RSV-T4 beside Lilith's night dialect; Veto Gate = bil/na.
 ## IV. Four-element content test
 
 - **Inputs:** founder order 2026-12-30 (Gemini wrong voices/languages;
-  Sorrors French/Moorish/Swahili Brightmoor Moorish English hood
+  Sorrors Moorish/French/Punjabi/Swahili Brightmoor Moorish English hood
   slang; hook Sorrors sung tritonal harmonic cadence + solfeggio;
   Lilith own dialect/accent; choir Latin/Greek/Babalonian chant;
   voice defaults seated; Gemini-safe sheets; no announcement until
